@@ -1,5 +1,41 @@
 [
  {
+  "t": "2026-12-03T10:44:33-05:00",
+  "side": "buy",
+  "symbol": "PLTR",
+  "usd": 15966.62,
+  "price": 183.505,
+  "status": "pending_new",
+  "why": "Rank #4 with score +0.49",
+  "error": null,
+  "score": 0.4905,
+  "reasons": [
+   "20d +6.9%, 60d +8.2% (momentum rank +0.74)",
+   "trend 4/4 (price vs 20/50/200-day avg)",
+   "RSI 58",
+   "history: 51 similar setups, 49% rose, avg -1.12% over next 5d",
+   "news +0.26 from 2 headlines \u2014 \"Palantir Commits \u00a31.34 Million to Apprenticeship Levy Funding in England\""
+  ]
+ },
+ {
+  "t": "2026-12-03T10:44:33-05:00",
+  "side": "sell",
+  "symbol": "XLF",
+  "usd": 16067.11,
+  "price": 56.24,
+  "status": "pending_new",
+  "why": "Dropped to rank #19 (keep if top 10)",
+  "error": null,
+  "score": 0.0264,
+  "reasons": [
+   "20d -5.0%, 60d -1.1% (momentum rank -0.16)",
+   "trend 3/4 (price vs 20/50/200-day avg)",
+   "RSI 47",
+   "history: 24 similar setups, 42% rose, avg -0.36% over next 5d",
+   "news: none in 24h"
+  ]
+ },
+ {
   "t": "2026-11-24T15:12:35-05:00",
   "side": "buy",
   "symbol": "XLF",
