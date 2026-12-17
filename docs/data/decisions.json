@@ -1,5 +1,41 @@
 [
  {
+  "t": "2026-12-17T13:16:34-05:00",
+  "side": "buy",
+  "symbol": "ANET",
+  "usd": 15172.97,
+  "price": 216.055,
+  "status": "pending_new",
+  "why": "Rank #1 with score +0.53",
+  "error": null,
+  "score": 0.5337,
+  "reasons": [
+   "20d +11.4%, 60d +6.2% (momentum rank +0.84)",
+   "trend 4/4 (price vs 20/50/200-day avg)",
+   "RSI 65",
+   "history: 77 similar setups, 40% rose, avg -2.76% over next 5d",
+   "news +0.76 from 1 headlines \u2014 \"UBS Identifies Arista Networks as a Top Pick for AI Infrastructure\""
+  ]
+ },
+ {
+  "t": "2026-12-17T13:16:34-05:00",
+  "side": "sell",
+  "symbol": "AAPL",
+  "usd": 14979.7,
+  "price": 329.76,
+  "status": "pending_new",
+  "why": "Score fell to -0.06",
+  "error": null,
+  "score": -0.059,
+  "reasons": [
+   "20d -6.4%, 60d -2.1% (momentum rank -0.42)",
+   "trend 2/4 (price vs 20/50/200-day avg)",
+   "RSI 36",
+   "history: 39 similar setups, 54% rose, avg +1.04% over next 5d",
+   "news +0.00 from 1 headlines"
+  ]
+ },
+ {
   "t": "2026-12-03T10:44:33-05:00",
   "side": "buy",
   "symbol": "PLTR",

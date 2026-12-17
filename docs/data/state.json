@@ -1,893 +1,893 @@
 {
- "updated": "2026-12-03T10:44:33-05:00",
- "equity": 99780.23,
- "cash": 7767.91,
+ "updated": "2026-12-17T13:16:34-05:00",
+ "equity": 97692.97,
+ "cash": 3907.69,
  "start_equity": 99989.81,
  "highs": {
-  "AAPL": 352.2,
-  "AMZN": 258.01,
+  "AMZN": 259.7805,
+  "ANET": 216.07,
   "COST": 1103.38,
   "LLY": 1411.475,
-  "PLTR": 183.5,
+  "PLTR": 192.99,
   "XLV": 184.865
  },
  "positions": [
   {
-   "symbol": "AMZN",
-   "qty": 63.5892,
-   "value": 16406.657,
-   "entry": 251.6148,
-   "price": 258.01,
-   "pl": 0.0254,
-   "score": 0.4382,
+   "symbol": "PLTR",
+   "qty": 86.9661,
+   "value": 16783.5821,
+   "entry": 183.5959,
+   "price": 192.99,
+   "pl": 0.0512,
+   "score": 0.5219,
    "reasons": [
-    "20d -3.0%, 60d +2.2% (momentum rank +0.58)",
-    "trend 3/4 (price vs 20/50/200-day avg)",
-    "RSI 51",
-    "history: too few similar setups",
-    "news +0.53 from 9 headlines \u2014 \"PointFive Signs Business Plan Agreement with AWS\""
+    "20d +23.2%, 60d +0.6% (momentum rank +0.89)",
+    "trend 4/4 (price vs 20/50/200-day avg)",
+    "RSI 62",
+    "history: 50 similar setups, 52% rose, avg -0.49% over next 5d",
+    "news +0.00 from 1 headlines"
    ]
   },
   {
-   "symbol": "COST",
-   "qty": 14.6744,
-   "value": 16191.4915,
-   "entry": 1090.33,
-   "price": 1103.38,
-   "pl": 0.012,
-   "score": 0.7249,
+   "symbol": "AMZN",
+   "qty": 63.5892,
+   "value": 16519.2417,
+   "entry": 251.6148,
+   "price": 259.7805,
+   "pl": 0.0325,
+   "score": 0.3351,
    "reasons": [
-    "20d +8.4%, 60d +25.9% (momentum rank +1.00)",
+    "20d -3.0%, 60d +4.2% (momentum rank +0.53)",
     "trend 4/4 (price vs 20/50/200-day avg)",
-    "RSI 69",
-    "history: 71 similar setups, 61% rose, avg +0.82% over next 5d",
-    "news +0.41 from 4 headlines \u2014 \"Costain Group PLC CEO Exercises and Retains Share Options\""
+    "RSI 54",
+    "history: 15 similar setups, 7% rose, avg -2.08% over next 5d",
+    "news +0.48 from 3 headlines \u2014 \"ButterflyMX Integrates with Amazon Key for Secure Property Access\""
    ]
   },
   {
    "symbol": "XLV",
    "qty": 86.5472,
-   "value": 15751.5994,
+   "value": 15372.5224,
    "entry": 184.87,
-   "price": 182.0,
-   "pl": -0.0155,
-   "score": 0.5073,
+   "price": 177.62,
+   "pl": -0.0392,
+   "score": 0.225,
    "reasons": [
-    "20d -4.0%, 60d +9.7% (momentum rank +0.79)",
-    "trend 3/4 (price vs 20/50/200-day avg)",
-    "RSI 50",
-    "history: 15 similar setups, 87% rose, avg +0.91% over next 5d",
+    "20d -2.0%, 60d +5.2% (momentum rank +0.63)",
+    "trend 2/4 (price vs 20/50/200-day avg)",
+    "RSI 42",
+    "history: 32 similar setups, 59% rose, avg -0.04% over next 5d",
     "news: none in 24h"
+   ]
+  },
+  {
+   "symbol": "ANET",
+   "qty": 70.1841,
+   "value": 15164.6761,
+   "entry": 216.188,
+   "price": 216.07,
+   "pl": -0.0005,
+   "score": 0.5337,
+   "reasons": [
+    "20d +11.4%, 60d +6.2% (momentum rank +0.84)",
+    "trend 4/4 (price vs 20/50/200-day avg)",
+    "RSI 65",
+    "history: 77 similar setups, 40% rose, avg -2.76% over next 5d",
+    "news +0.76 from 1 headlines \u2014 \"UBS Identifies Arista Networks as a Top Pick for AI Infrastructure\""
    ]
   },
   {
    "symbol": "LLY",
    "qty": 11.3336,
-   "value": 15719.0299,
+   "value": 15020.3132,
    "entry": 1411.73,
-   "price": 1386.94,
-   "pl": -0.0176,
-   "score": 0.5792,
+   "price": 1325.29,
+   "pl": -0.0612,
+   "score": 0.4286,
    "reasons": [
-    "20d -2.1%, 60d +23.5% (momentum rank +0.95)",
-    "trend 3/4 (price vs 20/50/200-day avg)",
-    "RSI 54",
-    "history: too few similar setups",
-    "news +0.82 from 1 headlines \u2014 \"FDA Approves Illumina's TruSight Oncology Comprehensive Kit for Retevmo\""
+    "20d -4.2%, 60d +15.3% (momentum rank +0.95)",
+    "trend 2/4 (price vs 20/50/200-day avg)",
+    "RSI 40",
+    "history: 45 similar setups, 60% rose, avg +1.63% over next 5d",
+    "news +0.10 from 1 headlines \u2014 \"Eli Lilly Expands PeptiDream Partnership With $65 Million Upfront Payment\""
    ]
   },
   {
-   "symbol": "AAPL",
-   "qty": 45.4254,
-   "value": 15649.0445,
-   "entry": 352.2258,
-   "price": 344.5,
-   "pl": -0.0219,
-   "score": 0.3611,
+   "symbol": "COST",
+   "qty": 14.6744,
+   "value": 14924.94,
+   "entry": 1090.33,
+   "price": 1017.07,
+   "pl": -0.0672,
+   "score": 0.4581,
    "reasons": [
-    "20d -1.4%, 60d +9.3% (momentum rank +0.89)",
-    "trend 3/4 (price vs 20/50/200-day avg)",
-    "RSI 46",
-    "history: 24 similar setups, 38% rose, avg -0.67% over next 5d",
-    "news +0.23 from 5 headlines \u2014 \"Apple Announces Winners of the 2026 App Store Awards\""
-   ]
-  },
-  {
-   "symbol": "PLTR",
-   "qty": 67.0,
-   "value": 12294.5,
-   "entry": 183.5922,
-   "price": 183.5,
-   "pl": -0.0005,
-   "score": 0.4905,
-   "reasons": [
-    "20d +6.9%, 60d +8.2% (momentum rank +0.74)",
-    "trend 4/4 (price vs 20/50/200-day avg)",
-    "RSI 58",
-    "history: 51 similar setups, 49% rose, avg -1.12% over next 5d",
-    "news +0.26 from 2 headlines \u2014 \"Palantir Commits \u00a31.34 Million to Apprenticeship Levy Funding in England\""
+    "20d -4.7%, 60d +15.7% (momentum rank +1.00)",
+    "trend 2/4 (price vs 20/50/200-day avg)",
+    "RSI 38",
+    "history: 54 similar setups, 63% rose, avg +0.48% over next 5d",
+    "news +0.37 from 3 headlines \u2014 \"Costco Executive Vice President Sells $2.06 Million in Shares\""
    ]
   }
  ],
  "scores": [
   {
-   "symbol": "COST",
-   "score": 0.7249,
+   "symbol": "ANET",
+   "score": 0.5337,
    "parts": {
-    "momentum": 1.0,
+    "momentum": 0.842,
     "trend": 1.0,
-    "history": 0.415,
-    "news": 0.612,
-    "rsi": 0.0
-   },
-   "price": 1103.76,
-   "shock": false,
-   "reasons": [
-    "20d +8.4%, 60d +25.9% (momentum rank +1.00)",
-    "trend 4/4 (price vs 20/50/200-day avg)",
-    "RSI 69",
-    "history: 71 similar setups, 61% rose, avg +0.82% over next 5d",
-    "news +0.41 from 4 headlines \u2014 \"Costain Group PLC CEO Exercises and Retains Share Options\""
-   ]
-  },
-  {
-   "symbol": "LLY",
-   "score": 0.5792,
-   "parts": {
-    "momentum": 0.947,
-    "trend": 0.5,
-    "history": 0.0,
+    "history": -0.695,
     "news": 1.0,
     "rsi": 0.2
    },
-   "price": 1386.79,
+   "price": 216.055,
    "shock": false,
    "reasons": [
-    "20d -2.1%, 60d +23.5% (momentum rank +0.95)",
-    "trend 3/4 (price vs 20/50/200-day avg)",
-    "RSI 54",
-    "history: too few similar setups",
-    "news +0.82 from 1 headlines \u2014 \"FDA Approves Illumina's TruSight Oncology Comprehensive Kit for Retevmo\""
-   ]
-  },
-  {
-   "symbol": "XLV",
-   "score": 0.5073,
-   "parts": {
-    "momentum": 0.789,
-    "trend": 0.5,
-    "history": 0.727,
-    "news": 0.0,
-    "rsi": 0.0
-   },
-   "price": 181.99,
-   "shock": false,
-   "reasons": [
-    "20d -4.0%, 60d +9.7% (momentum rank +0.79)",
-    "trend 3/4 (price vs 20/50/200-day avg)",
-    "RSI 50",
-    "history: 15 similar setups, 87% rose, avg +0.91% over next 5d",
-    "news: none in 24h"
+    "20d +11.4%, 60d +6.2% (momentum rank +0.84)",
+    "trend 4/4 (price vs 20/50/200-day avg)",
+    "RSI 65",
+    "history: 77 similar setups, 40% rose, avg -2.76% over next 5d",
+    "news +0.76 from 1 headlines \u2014 \"UBS Identifies Arista Networks as a Top Pick for AI Infrastructure\""
    ]
   },
   {
    "symbol": "PLTR",
-   "score": 0.4905,
-   "parts": {
-    "momentum": 0.737,
-    "trend": 1.0,
-    "history": -0.3,
-    "news": 0.397,
-    "rsi": 0.2
-   },
-   "price": 183.505,
-   "shock": false,
-   "reasons": [
-    "20d +6.9%, 60d +8.2% (momentum rank +0.74)",
-    "trend 4/4 (price vs 20/50/200-day avg)",
-    "RSI 58",
-    "history: 51 similar setups, 49% rose, avg -1.12% over next 5d",
-    "news +0.26 from 2 headlines \u2014 \"Palantir Commits \u00a31.34 Million to Apprenticeship Levy Funding in England\""
-   ]
-  },
-  {
-   "symbol": "AMZN",
-   "score": 0.4382,
-   "parts": {
-    "momentum": 0.579,
-    "trend": 0.5,
-    "history": 0.0,
-    "news": 0.797,
-    "rsi": 0.2
-   },
-   "price": 258.05,
-   "shock": false,
-   "reasons": [
-    "20d -3.0%, 60d +2.2% (momentum rank +0.58)",
-    "trend 3/4 (price vs 20/50/200-day avg)",
-    "RSI 51",
-    "history: too few similar setups",
-    "news +0.53 from 9 headlines \u2014 \"PointFive Signs Business Plan Agreement with AWS\""
-   ]
-  },
-  {
-   "symbol": "XLE",
-   "score": 0.4061,
-   "parts": {
-    "momentum": 0.368,
-    "trend": 0.5,
-    "history": 0.853,
-    "news": 0.0,
-    "rsi": 0.0
-   },
-   "price": 63.015,
-   "shock": false,
-   "reasons": [
-    "20d -0.8%, 60d -2.9% (momentum rank +0.37)",
-    "trend 3/4 (price vs 20/50/200-day avg)",
-    "RSI 49",
-    "history: 15 similar setups, 73% rose, avg +1.54% over next 5d",
-    "news: none in 24h"
-   ]
-  },
-  {
-   "symbol": "AAPL",
-   "score": 0.3611,
+   "score": 0.5219,
    "parts": {
     "momentum": 0.895,
-    "trend": 0.5,
-    "history": -0.417,
-    "news": 0.34,
-    "rsi": 0.0
-   },
-   "price": 344.52,
-   "shock": false,
-   "reasons": [
-    "20d -1.4%, 60d +9.3% (momentum rank +0.89)",
-    "trend 3/4 (price vs 20/50/200-day avg)",
-    "RSI 46",
-    "history: 24 similar setups, 38% rose, avg -0.67% over next 5d",
-    "news +0.23 from 5 headlines \u2014 \"Apple Announces Winners of the 2026 App Store Awards\""
-   ]
-  },
-  {
-   "symbol": "TSLA",
-   "score": 0.3524,
-   "parts": {
-    "momentum": 0.842,
     "trend": 1.0,
-    "history": -1.0,
-    "news": 0.198,
+    "history": -0.083,
+    "news": 0.0,
     "rsi": 0.2
    },
-   "price": 425.055,
+   "price": 193.0,
    "shock": false,
    "reasons": [
-    "20d +10.3%, 60d +15.6% (momentum rank +0.84)",
+    "20d +23.2%, 60d +0.6% (momentum rank +0.89)",
     "trend 4/4 (price vs 20/50/200-day avg)",
-    "RSI 63",
-    "history: 47 similar setups, 21% rose, avg -2.69% over next 5d",
-    "news +0.13 from 4 headlines \u2014 \"Tesla November Vehicle Registrations in Germany Increase 257% Year-Over-Year\""
-   ]
-  },
-  {
-   "symbol": "ANET",
-   "score": 0.3248,
-   "parts": {
-    "momentum": 0.632,
-    "trend": 1.0,
-    "history": -0.673,
-    "news": 0.0,
-    "rsi": 0.2
-   },
-   "price": 199.245,
-   "shock": false,
-   "reasons": [
-    "20d +11.6%, 60d +3.3% (momentum rank +0.63)",
-    "trend 4/4 (price vs 20/50/200-day avg)",
-    "RSI 57",
-    "history: 75 similar setups, 41% rose, avg -2.84% over next 5d",
+    "RSI 62",
+    "history: 50 similar setups, 52% rose, avg -0.49% over next 5d",
     "news +0.00 from 1 headlines"
-   ]
-  },
-  {
-   "symbol": "GE",
-   "score": 0.322,
-   "parts": {
-    "momentum": 0.684,
-    "trend": 0.5,
-    "history": -0.141,
-    "news": 0.0,
-    "rsi": 0.2
-   },
-   "price": 338.88,
-   "shock": false,
-   "reasons": [
-    "20d +2.9%, 60d +4.3% (momentum rank +0.68)",
-    "trend 3/4 (price vs 20/50/200-day avg)",
-    "RSI 60",
-    "history: 72 similar setups, 47% rose, avg -0.34% over next 5d",
-    "news: none in 24h"
-   ]
-  },
-  {
-   "symbol": "META",
-   "score": 0.2797,
-   "parts": {
-    "momentum": 0.474,
-    "trend": 0.5,
-    "history": 0.0,
-    "news": -0.05,
-    "rsi": 0.2
-   },
-   "price": 631.47,
-   "shock": false,
-   "reasons": [
-    "20d +0.2%, 60d -3.3% (momentum rank +0.47)",
-    "trend 3/4 (price vs 20/50/200-day avg)",
-    "RSI 50",
-    "history: too few similar setups",
-    "news -0.03 from 5 headlines \u2014 \"EU Accuses Meta of Breaching Digital Services Act Over Scam Ads\""
-   ]
-  },
-  {
-   "symbol": "AMD",
-   "score": 0.2605,
-   "parts": {
-    "momentum": 0.421,
-    "trend": 0.5,
-    "history": -0.704,
-    "news": 1.0,
-    "rsi": 0.0
-   },
-   "price": 478.96,
-   "shock": false,
-   "reasons": [
-    "20d -2.0%, 60d -8.1% (momentum rank +0.42)",
-    "trend 3/4 (price vs 20/50/200-day avg)",
-    "RSI 49",
-    "history: 36 similar setups, 33% rose, avg -1.48% over next 5d",
-    "news +0.79 from 1 headlines \u2014 \"AMD CTO Discusses Supply Chain and 2027 Outlook\""
-   ]
-  },
-  {
-   "symbol": "AVGO",
-   "score": 0.2305,
-   "parts": {
-    "momentum": 0.526,
-    "trend": 0.0,
-    "history": 0.0,
-    "news": 0.35,
-    "rsi": 0.2
-   },
-   "price": 340.0,
-   "shock": false,
-   "reasons": [
-    "20d +4.5%, 60d -6.5% (momentum rank +0.53)",
-    "trend 2/4 (price vs 20/50/200-day avg)",
-    "RSI 53",
-    "history: too few similar setups",
-    "news +0.23 from 3 headlines \u2014 \"Oppenheimer Projects Upside for Broadcom Ahead of Earnings\""
-   ]
-  },
-  {
-   "symbol": "ARKK",
-   "score": 0.1939,
-   "parts": {
-    "momentum": -0.053,
-    "trend": 0.0,
-    "history": 0.948,
-    "news": 0.0,
-    "rsi": 0.2
-   },
-   "price": 75.04,
-   "shock": false,
-   "reasons": [
-    "20d -6.6%, 60d -11.3% (momentum rank -0.05)",
-    "trend 2/4 (price vs 20/50/200-day avg)",
-    "RSI 51",
-    "history: 29 similar setups, 72% rose, avg +2.12% over next 5d",
-    "news: none in 24h"
-   ]
-  },
-  {
-   "symbol": "XOM",
-   "score": 0.1773,
-   "parts": {
-    "momentum": 0.263,
-    "trend": 0.0,
-    "history": 0.492,
-    "news": 0.0,
-    "rsi": 0.0
-   },
-   "price": 161.63,
-   "shock": false,
-   "reasons": [
-    "20d -3.9%, 60d -1.0% (momentum rank +0.26)",
-    "trend 2/4 (price vs 20/50/200-day avg)",
-    "RSI 44",
-    "history: 48 similar setups, 62% rose, avg +0.97% over next 5d",
-    "news +0.00 from 1 headlines"
-   ]
-  },
-  {
-   "symbol": "SPY",
-   "score": 0.1597,
-   "parts": {
-    "momentum": 0.158,
-    "trend": 0.5,
-    "history": -0.064,
-    "news": 0.0,
-    "rsi": 0.0
-   },
-   "price": 735.915,
-   "shock": false,
-   "reasons": [
-    "20d -4.0%, 60d -3.2% (momentum rank +0.16)",
-    "trend 3/4 (price vs 20/50/200-day avg)",
-    "RSI 48",
-    "history: 21 similar setups, 48% rose, avg -0.06% over next 5d",
-    "news: none in 24h"
    ]
   },
   {
    "symbol": "MU",
-   "score": 0.123,
+   "score": 0.4833,
    "parts": {
-    "momentum": 0.211,
-    "trend": 0.0,
-    "history": 0.004,
-    "news": 0.261,
+    "momentum": 0.474,
+    "trend": 0.5,
+    "history": 0.617,
+    "news": 0.485,
     "rsi": 0.2
    },
-   "price": 754.17,
+   "price": 837.27,
    "shock": false,
    "reasons": [
-    "20d -5.2%, 60d -26.6% (momentum rank +0.21)",
+    "20d +18.7%, 60d -21.9% (momentum rank +0.47)",
+    "trend 3/4 (price vs 20/50/200-day avg)",
+    "RSI 59",
+    "history: 77 similar setups, 56% rose, avg +3.74% over next 5d",
+    "news +0.32 from 3 headlines \u2014 \"Micron Announces $25 Billion Investment in New York Advanced Packaging Facility\""
+   ]
+  },
+  {
+   "symbol": "AMD",
+   "score": 0.4832,
+   "parts": {
+    "momentum": 0.211,
+    "trend": 1.0,
+    "history": 0.0,
+    "news": 1.0,
+    "rsi": 0.2
+   },
+   "price": 500.25,
+   "shock": false,
+   "reasons": [
+    "20d -5.6%, 60d -18.6% (momentum rank +0.21)",
+    "trend 4/4 (price vs 20/50/200-day avg)",
+    "RSI 56",
+    "history: too few similar setups",
+    "news +0.75 from 1 headlines \u2014 \"AMD Shares Rally Following Reports of Potential Easing of U.S. Chip Export Restrictions to\""
+   ]
+  },
+  {
+   "symbol": "META",
+   "score": 0.4666,
+   "parts": {
+    "momentum": 0.684,
+    "trend": 1.0,
+    "history": -0.437,
+    "news": 0.526,
+    "rsi": 0.2
+   },
+   "price": 708.57,
+   "shock": false,
+   "reasons": [
+    "20d +15.0%, 60d -4.7% (momentum rank +0.68)",
+    "trend 4/4 (price vs 20/50/200-day avg)",
+    "RSI 64",
+    "history: 52 similar setups, 44% rose, avg -1.29% over next 5d",
+    "news +0.35 from 5 headlines \u2014 \"Meta Begins Rolling Out Personal AI Agent 'Muse' on Smart Glasses\""
+   ]
+  },
+  {
+   "symbol": "COST",
+   "score": 0.4581,
+   "parts": {
+    "momentum": 1.0,
+    "trend": 0.0,
+    "history": 0.378,
+    "news": 0.55,
+    "rsi": 0.0
+   },
+   "price": 1016.94,
+   "shock": false,
+   "reasons": [
+    "20d -4.7%, 60d +15.7% (momentum rank +1.00)",
+    "trend 2/4 (price vs 20/50/200-day avg)",
+    "RSI 38",
+    "history: 54 similar setups, 63% rose, avg +0.48% over next 5d",
+    "news +0.37 from 3 headlines \u2014 \"Costco Executive Vice President Sells $2.06 Million in Shares\""
+   ]
+  },
+  {
+   "symbol": "LLY",
+   "score": 0.4286,
+   "parts": {
+    "momentum": 0.947,
+    "trend": 0.0,
+    "history": 0.606,
+    "news": 0.154,
+    "rsi": 0.0
+   },
+   "price": 1325.18,
+   "shock": false,
+   "reasons": [
+    "20d -4.2%, 60d +15.3% (momentum rank +0.95)",
+    "trend 2/4 (price vs 20/50/200-day avg)",
+    "RSI 40",
+    "history: 45 similar setups, 60% rose, avg +1.63% over next 5d",
+    "news +0.10 from 1 headlines \u2014 \"Eli Lilly Expands PeptiDream Partnership With $65 Million Upfront Payment\""
+   ]
+  },
+  {
+   "symbol": "AMZN",
+   "score": 0.3351,
+   "parts": {
+    "momentum": 0.526,
+    "trend": 1.0,
+    "history": -1.0,
+    "news": 0.714,
+    "rsi": 0.2
+   },
+   "price": 259.77,
+   "shock": false,
+   "reasons": [
+    "20d -3.0%, 60d +4.2% (momentum rank +0.53)",
+    "trend 4/4 (price vs 20/50/200-day avg)",
+    "RSI 54",
+    "history: 15 similar setups, 7% rose, avg -2.08% over next 5d",
+    "news +0.48 from 3 headlines \u2014 \"ButterflyMX Integrates with Amazon Key for Secure Property Access\""
+   ]
+  },
+  {
+   "symbol": "XLV",
+   "score": 0.225,
+   "parts": {
+    "momentum": 0.632,
+    "trend": 0.0,
+    "history": 0.178,
+    "news": 0.0,
+    "rsi": 0.0
+   },
+   "price": 177.57,
+   "shock": false,
+   "reasons": [
+    "20d -2.0%, 60d +5.2% (momentum rank +0.63)",
+    "trend 2/4 (price vs 20/50/200-day avg)",
+    "RSI 42",
+    "history: 32 similar setups, 59% rose, avg -0.04% over next 5d",
+    "news: none in 24h"
+   ]
+  },
+  {
+   "symbol": "GE",
+   "score": 0.2095,
+   "parts": {
+    "momentum": 0.579,
+    "trend": 0.0,
+    "history": -0.671,
+    "news": 1.0,
+    "rsi": 0.2
+   },
+   "price": 330.06,
+   "shock": false,
+   "reasons": [
+    "20d +0.6%, 60d +3.4% (momentum rank +0.58)",
     "trend 2/4 (price vs 20/50/200-day avg)",
     "RSI 50",
-    "history: 17 similar setups, 53% rose, avg -0.22% over next 5d",
-    "news +0.17 from 2 headlines \u2014 \"Micron Technology Named a Top 25 Patent Holder in IFI S&P 100 Ranking\""
+    "history: 22 similar setups, 36% rose, avg -1.59% over next 5d",
+    "news +0.85 from 1 headlines \u2014 \"General Electric Pension Trust Seeds JUSE ETF Launch\""
+   ]
+  },
+  {
+   "symbol": "ORCL",
+   "score": 0.2038,
+   "parts": {
+    "momentum": 0.368,
+    "trend": 0.0,
+    "history": 0.303,
+    "news": 0.085,
+    "rsi": 0.2
+   },
+   "price": 120.38,
+   "shock": false,
+   "reasons": [
+    "20d +5.7%, 60d -16.4% (momentum rank +0.37)",
+    "trend 2/4 (price vs 20/50/200-day avg)",
+    "RSI 59",
+    "history: 37 similar setups, 46% rose, avg +1.54% over next 5d",
+    "news +0.06 from 2 headlines \u2014 \"City of Bettendorf Expands Use of Oracle NetSuite for Government\""
+   ]
+  },
+  {
+   "symbol": "AVGO",
+   "score": 0.1765,
+   "parts": {
+    "momentum": 0.789,
+    "trend": 0.5,
+    "history": -0.863,
+    "news": -0.085,
+    "rsi": 0.0
+   },
+   "price": 384.53,
+   "shock": false,
+   "reasons": [
+    "20d +8.6%, 60d +8.3% (momentum rank +0.79)",
+    "trend 3/4 (price vs 20/50/200-day avg)",
+    "RSI 66",
+    "history: 36 similar setups, 31% rose, avg -1.89% over next 5d",
+    "news -0.06 from 3 headlines \u2014 \"Reports of SpaceX-Broadcom AI Chip Partnership Denied\""
    ]
   },
   {
    "symbol": "QQQ",
-   "score": 0.0353,
+   "score": -0.0261,
    "parts": {
-    "momentum": 0.316,
-    "trend": 0.0,
-    "history": -0.297,
+    "momentum": 0.263,
+    "trend": -0.5,
+    "history": 0.0,
     "news": 0.0,
-    "rsi": 0.0
+    "rsi": 0.2
    },
-   "price": 669.44,
+   "price": 664.98,
    "shock": false,
    "reasons": [
-    "20d -3.3%, 60d -6.4% (momentum rank +0.32)",
-    "trend 2/4 (price vs 20/50/200-day avg)",
-    "RSI 50",
-    "history: 35 similar setups, 37% rose, avg -0.16% over next 5d",
+    "20d +0.8%, 60d -10.3% (momentum rank +0.26)",
+    "trend 1/4 (price vs 20/50/200-day avg)",
+    "RSI 53",
+    "history: too few similar setups",
     "news: none in 24h"
    ]
   },
   {
    "symbol": "XLF",
-   "score": 0.0264,
+   "score": -0.0355,
    "parts": {
-    "momentum": -0.158,
-    "trend": 0.5,
-    "history": -0.256,
-    "news": 0.0,
-    "rsi": 0.0
-   },
-   "price": 56.24,
-   "shock": false,
-   "reasons": [
-    "20d -5.0%, 60d -1.1% (momentum rank -0.16)",
-    "trend 3/4 (price vs 20/50/200-day avg)",
-    "RSI 47",
-    "history: 24 similar setups, 42% rose, avg -0.36% over next 5d",
-    "news: none in 24h"
-   ]
-  },
-  {
-   "symbol": "IWM",
-   "score": -0.0136,
-   "parts": {
-    "momentum": 0.0,
-    "trend": -0.5,
-    "history": 0.457,
-    "news": 0.0,
-    "rsi": 0.2
-   },
-   "price": 275.385,
-   "shock": false,
-   "reasons": [
-    "20d -3.0%, 60d -5.0% (momentum rank +0.00)",
-    "trend 1/4 (price vs 20/50/200-day avg)",
-    "RSI 52",
-    "history: 15 similar setups, 60% rose, avg +1.03% over next 5d",
-    "news: none in 24h"
-   ]
-  },
-  {
-   "symbol": "XLK",
-   "score": -0.0934,
-   "parts": {
-    "momentum": -0.211,
+    "momentum": 0.053,
     "trend": 0.0,
-    "history": -0.151,
+    "history": -0.257,
     "news": 0.0,
     "rsi": 0.0
    },
-   "price": 165.87,
+   "price": 54.16,
    "shock": false,
    "reasons": [
-    "20d -6.0%, 60d -11.6% (momentum rank -0.21)",
+    "20d -4.0%, 60d -0.7% (momentum rank +0.05)",
     "trend 2/4 (price vs 20/50/200-day avg)",
-    "RSI 47",
-    "history: 37 similar setups, 43% rose, avg -0.06% over next 5d",
-    "news: none in 24h"
-   ]
-  },
-  {
-   "symbol": "TLT",
-   "score": -0.0934,
-   "parts": {
-    "momentum": 0.105,
-    "trend": -0.5,
-    "history": 0.0,
-    "news": 0.0,
-    "rsi": 0.0
-   },
-   "price": 79.89,
-   "shock": false,
-   "reasons": [
-    "20d -1.9%, 60d -1.1% (momentum rank +0.11)",
-    "trend 1/4 (price vs 20/50/200-day avg)",
-    "RSI 46",
-    "history: too few similar setups",
+    "RSI 41",
+    "history: 59 similar setups, 42% rose, avg -0.42% over next 5d",
     "news: none in 24h"
    ]
   },
   {
    "symbol": "UNH",
-   "score": -0.1405,
+   "score": -0.042,
    "parts": {
-    "momentum": -0.421,
+    "momentum": 0.316,
     "trend": -0.5,
-    "history": -0.196,
-    "news": 1.0,
+    "history": 0.153,
+    "news": -0.282,
     "rsi": 0.0
    },
-   "price": 365.59,
+   "price": 346.49,
    "shock": false,
    "reasons": [
-    "20d -10.7%, 60d -6.4% (momentum rank -0.42)",
+    "20d -0.3%, 60d -6.1% (momentum rank +0.32)",
     "trend 1/4 (price vs 20/50/200-day avg)",
-    "RSI 47",
-    "history: 18 similar setups, 33% rose, avg +0.55% over next 5d",
-    "news +0.68 from 2 headlines \u2014 \"United Health Foundation Announces $500,000 Contribution to Georgia Healthcare Workforce I\""
+    "RSI 42",
+    "history: 71 similar setups, 54% rose, avg +0.33% over next 5d",
+    "news -0.19 from 2 headlines \u2014 \"UnitedHealth Group Announces $5 Billion Share Repurchase Plan for 2027\""
    ]
   },
   {
-   "symbol": "SMH",
-   "score": -0.153,
+   "symbol": "TLT",
+   "score": -0.052,
    "parts": {
-    "momentum": -0.105,
-    "trend": 0.0,
-    "history": -0.607,
-    "news": 0.0,
-    "rsi": 0.0
-   },
-   "price": 464.39,
-   "shock": false,
-   "reasons": [
-    "20d -7.9%, 60d -19.1% (momentum rank -0.11)",
-    "trend 2/4 (price vs 20/50/200-day avg)",
-    "RSI 47",
-    "history: 35 similar setups, 37% rose, avg -1.40% over next 5d",
-    "news: none in 24h"
-   ]
-  },
-  {
-   "symbol": "MSFT",
-   "score": -0.1856,
-   "parts": {
-    "momentum": -0.842,
-    "trend": 0.0,
-    "history": -0.386,
-    "news": 0.962,
-    "rsi": 0.0
-   },
-   "price": 467.34,
-   "shock": false,
-   "reasons": [
-    "20d -15.8%, 60d -4.8% (momentum rank -0.84)",
-    "trend 2/4 (price vs 20/50/200-day avg)",
-    "RSI 32",
-    "history: 67 similar setups, 40% rose, avg -0.77% over next 5d",
-    "news +0.64 from 6 headlines \u2014 \"CGI Collaborates with Microsoft to Advance Azure Trusted Research Environment\""
-   ]
-  },
-  {
-   "symbol": "UPRO",
-   "score": -0.1975,
-   "parts": {
-    "momentum": -0.316,
+    "momentum": 0.737,
     "trend": -0.5,
-    "history": 0.111,
+    "history": -0.74,
     "news": 0.0,
     "rsi": 0.0
    },
-   "price": 126.68,
+   "price": 80.675,
    "shock": false,
    "reasons": [
-    "20d -14.0%, 60d -13.8% (momentum rank -0.32)",
-    "trend 1/4 (price vs 20/50/200-day avg)",
-    "RSI 46",
-    "history: 28 similar setups, 50% rose, avg +0.44% over next 5d",
-    "news: none in 24h"
-   ]
-  },
-  {
-   "symbol": "UBER",
-   "score": -0.2086,
-   "parts": {
-    "momentum": -0.632,
-    "trend": -1.0,
-    "history": 0.465,
-    "news": 0.919,
-    "rsi": 0.0
-   },
-   "price": 64.0,
-   "shock": false,
-   "reasons": [
-    "20d -8.4%, 60d -10.0% (momentum rank -0.63)",
-    "trend 0/4 (price vs 20/50/200-day avg)",
-    "RSI 38",
-    "history: 87 similar setups, 61% rose, avg +0.99% over next 5d",
-    "news +0.61 from 1 headlines \u2014 \"Uber's South African EV Partner Valternative Raises $42 Million\""
-   ]
-  },
-  {
-   "symbol": "GOOGL",
-   "score": -0.2262,
-   "parts": {
-    "momentum": 0.053,
-    "trend": -0.5,
-    "history": -0.585,
-    "news": 0.0,
-    "rsi": 0.0
-   },
-   "price": 290.74,
-   "shock": false,
-   "reasons": [
-    "20d +0.6%, 60d -12.1% (momentum rank +0.05)",
+    "20d +1.0%, 60d +1.5% (momentum rank +0.74)",
     "trend 1/4 (price vs 20/50/200-day avg)",
     "RSI 48",
-    "history: 18 similar setups, 33% rose, avg -1.01% over next 5d",
+    "history: 15 similar setups, 13% rose, avg -0.96% over next 5d",
     "news: none in 24h"
    ]
   },
   {
-   "symbol": "CAT",
-   "score": -0.2829,
+   "symbol": "ARKK",
+   "score": -0.0576,
    "parts": {
-    "momentum": -0.526,
+    "momentum": 0.158,
     "trend": -0.5,
     "history": 0.0,
     "news": 0.0,
-    "rsi": 0.0
+    "rsi": 0.2
    },
-   "price": 597.42,
+   "price": 74.38,
    "shock": false,
    "reasons": [
-    "20d +1.0%, 60d -26.6% (momentum rank -0.53)",
+    "20d +4.7%, 60d -17.1% (momentum rank +0.16)",
     "trend 1/4 (price vs 20/50/200-day avg)",
-    "RSI 49",
+    "RSI 54",
     "history: too few similar setups",
     "news: none in 24h"
    ]
   },
   {
-   "symbol": "TQQQ",
-   "score": -0.2934,
+   "symbol": "AAPL",
+   "score": -0.059,
    "parts": {
-    "momentum": -0.263,
-    "trend": -0.5,
-    "history": -0.447,
+    "momentum": -0.421,
+    "trend": 0.0,
+    "history": 0.336,
     "news": 0.0,
     "rsi": 0.0
    },
-   "price": 52.995,
+   "price": 329.76,
    "shock": false,
    "reasons": [
-    "20d -14.9%, 60d -25.8% (momentum rank -0.26)",
+    "20d -6.4%, 60d -2.1% (momentum rank -0.42)",
+    "trend 2/4 (price vs 20/50/200-day avg)",
+    "RSI 36",
+    "history: 39 similar setups, 54% rose, avg +1.04% over next 5d",
+    "news +0.00 from 1 headlines"
+   ]
+  },
+  {
+   "symbol": "SMH",
+   "score": -0.0734,
+   "parts": {
+    "momentum": 0.105,
+    "trend": -0.5,
+    "history": 0.0,
+    "news": 0.0,
+    "rsi": 0.2
+   },
+   "price": 464.095,
+   "shock": false,
+   "reasons": [
+    "20d +1.0%, 60d -22.8% (momentum rank +0.11)",
     "trend 1/4 (price vs 20/50/200-day avg)",
-    "RSI 46",
-    "history: 35 similar setups, 37% rose, avg -0.76% over next 5d",
+    "RSI 53",
+    "history: too few similar setups",
     "news: none in 24h"
    ]
   },
   {
-   "symbol": "NVDA",
-   "score": -0.2935,
+   "symbol": "TSLA",
+   "score": -0.0903,
    "parts": {
-    "momentum": -0.474,
-    "trend": -1.0,
-    "history": -0.093,
-    "news": 0.781,
+    "momentum": 0.421,
+    "trend": -0.5,
+    "history": -0.617,
+    "news": 0.212,
     "rsi": 0.0
    },
-   "price": 148.865,
+   "price": 376.835,
    "shock": false,
    "reasons": [
-    "20d -25.5%, 60d -33.3% (momentum rank -0.47)",
-    "trend 0/4 (price vs 20/50/200-day avg)",
-    "RSI 39",
-    "history: 42 similar setups, 50% rose, avg -0.37% over next 5d",
-    "news +0.52 from 4 headlines \u2014 \"Reports Surface Regarding NVIDIA's Past Mellanox Deal Approval Conditions\""
+    "20d -1.8%, 60d -0.9% (momentum rank +0.42)",
+    "trend 1/4 (price vs 20/50/200-day avg)",
+    "RSI 50",
+    "history: 35 similar setups, 40% rose, avg -1.67% over next 5d",
+    "news +0.14 from 4 headlines \u2014 \"Tesla Senior Vice President Sells $12 Million in Shares\""
    ]
   },
   {
-   "symbol": "CRM",
-   "score": -0.3064,
+   "symbol": "XLK",
+   "score": -0.105,
    "parts": {
-    "momentum": -0.895,
+    "momentum": 0.0,
     "trend": -0.5,
-    "history": 0.252,
-    "news": 0.444,
-    "rsi": -0.3
+    "history": 0.0,
+    "news": 0.0,
+    "rsi": 0.2
    },
-   "price": 173.24,
+   "price": 164.68,
    "shock": false,
    "reasons": [
-    "20d -23.7%, 60d -28.9% (momentum rank -0.89)",
+    "20d +0.5%, 60d -15.7% (momentum rank +0.00)",
     "trend 1/4 (price vs 20/50/200-day avg)",
-    "RSI 27",
-    "history: 27 similar setups, 56% rose, avg +0.56% over next 5d",
-    "news +0.30 from 2 headlines \u2014 \"Analysts Adjust Price Targets for Salesforce Following Q3 Earnings\""
+    "RSI 52",
+    "history: too few similar setups",
+    "news: none in 24h"
+   ]
+  },
+  {
+   "symbol": "XLE",
+   "score": -0.1267,
+   "parts": {
+    "momentum": -0.474,
+    "trend": -0.5,
+    "history": 0.702,
+    "news": 0.0,
+    "rsi": 0.0
+   },
+   "price": 58.595,
+   "shock": false,
+   "reasons": [
+    "20d -4.4%, 60d -6.1% (momentum rank -0.47)",
+    "trend 1/4 (price vs 20/50/200-day avg)",
+    "RSI 37",
+    "history: 42 similar setups, 67% rose, avg +1.48% over next 5d",
+    "news: none in 24h"
+   ]
+  },
+  {
+   "symbol": "SPY",
+   "score": -0.2094,
+   "parts": {
+    "momentum": -0.053,
+    "trend": -0.5,
+    "history": -0.343,
+    "news": 0.0,
+    "rsi": 0.0
+   },
+   "price": 717.33,
+   "shock": false,
+   "reasons": [
+    "20d -1.8%, 60d -6.6% (momentum rank -0.05)",
+    "trend 1/4 (price vs 20/50/200-day avg)",
+    "RSI 47",
+    "history: 26 similar setups, 38% rose, avg -0.45% over next 5d",
+    "news: none in 24h"
+   ]
+  },
+  {
+   "symbol": "XOM",
+   "score": -0.2098,
+   "parts": {
+    "momentum": -0.684,
+    "trend": -0.5,
+    "history": 0.44,
+    "news": 0.216,
+    "rsi": 0.0
+   },
+   "price": 149.89,
+   "shock": false,
+   "reasons": [
+    "20d -6.7%, 60d -6.4% (momentum rank -0.68)",
+    "trend 1/4 (price vs 20/50/200-day avg)",
+    "RSI 33",
+    "history: 53 similar setups, 62% rose, avg +0.78% over next 5d",
+    "news +0.14 from 2 headlines \u2014 \"ExxonMobil and Chevron Sign Preliminary Agreements to Reestablish Operations in Iraq\""
+   ]
+  },
+  {
+   "symbol": "IWM",
+   "score": -0.3052,
+   "parts": {
+    "momentum": -0.158,
+    "trend": -1.0,
+    "history": -0.039,
+    "news": 0.0,
+    "rsi": 0.0
+   },
+   "price": 264.435,
+   "shock": false,
+   "reasons": [
+    "20d -1.7%, 60d -5.8% (momentum rank -0.16)",
+    "trend 0/4 (price vs 20/50/200-day avg)",
+    "RSI 45",
+    "history: 21 similar setups, 48% rose, avg +0.03% over next 5d",
+    "news: none in 24h"
+   ]
+  },
+  {
+   "symbol": "TQQQ",
+   "score": -0.3283,
+   "parts": {
+    "momentum": -0.211,
+    "trend": -0.5,
+    "history": -0.801,
+    "news": 0.0,
+    "rsi": 0.2
+   },
+   "price": 51.01,
+   "shock": false,
+   "reasons": [
+    "20d -2.7%, 60d -35.2% (momentum rank -0.21)",
+    "trend 1/4 (price vs 20/50/200-day avg)",
+    "RSI 50",
+    "history: 36 similar setups, 31% rose, avg -1.65% over next 5d",
+    "news: none in 24h"
    ]
   },
   {
    "symbol": "JPM",
-   "score": -0.3168,
+   "score": -0.3333,
    "parts": {
-    "momentum": -0.737,
+    "momentum": -0.842,
     "trend": -0.5,
-    "history": 0.146,
-    "news": 0.0,
+    "history": -0.119,
+    "news": 0.454,
     "rsi": 0.0
    },
-   "price": 319.74,
+   "price": 301.085,
    "shock": false,
    "reasons": [
-    "20d -9.2%, 60d -9.4% (momentum rank -0.74)",
+    "20d -7.1%, 60d -10.4% (momentum rank -0.84)",
     "trend 1/4 (price vs 20/50/200-day avg)",
-    "RSI 41",
-    "history: 66 similar setups, 55% rose, avg +0.22% over next 5d",
-    "news +0.00 from 2 headlines"
+    "RSI 37",
+    "history: 75 similar setups, 48% rose, avg -0.32% over next 5d",
+    "news +0.30 from 5 headlines \u2014 \"JPMorgan Chase Increases Stake in Vistry Group\""
    ]
   },
   {
    "symbol": "SOXL",
-   "score": -0.4052,
+   "score": -0.3348,
    "parts": {
-    "momentum": -0.368,
-    "trend": -1.0,
-    "history": -0.223,
+    "momentum": -0.105,
+    "trend": -0.5,
+    "history": -0.891,
     "news": 0.0,
     "rsi": 0.0
    },
-   "price": 45.65,
+   "price": 44.175,
    "shock": false,
    "reasons": [
-    "20d -31.5%, 60d -63.7% (momentum rank -0.37)",
-    "trend 0/4 (price vs 20/50/200-day avg)",
-    "RSI 43",
-    "history: 71 similar setups, 52% rose, avg -1.06% over next 5d",
+    "20d -10.3%, 60d -69.8% (momentum rank -0.11)",
+    "trend 1/4 (price vs 20/50/200-day avg)",
+    "RSI 49",
+    "history: 23 similar setups, 30% rose, avg -4.34% over next 5d",
     "news: none in 24h"
    ]
   },
   {
-   "symbol": "ORCL",
-   "score": -0.4867,
-   "parts": {
-    "momentum": -0.684,
-    "trend": -1.0,
-    "history": -0.122,
-    "news": -0.046,
-    "rsi": 0.0
-   },
-   "price": 105.26,
-   "shock": false,
-   "reasons": [
-    "20d -14.9%, 60d -34.6% (momentum rank -0.68)",
-    "trend 0/4 (price vs 20/50/200-day avg)",
-    "RSI 40",
-    "history: 92 similar setups, 43% rose, avg +0.03% over next 5d",
-    "news -0.03 from 2 headlines \u2014 \"Oracle and Tech Industry Leaders Call for Post-Quantum Cryptography Transition\""
-   ]
-  },
-  {
    "symbol": "GS",
-   "score": -0.4945,
+   "score": -0.3373,
    "parts": {
     "momentum": -0.579,
-    "trend": -1.0,
-    "history": -0.341,
-    "news": -0.017,
+    "trend": -0.5,
+    "history": -0.526,
+    "news": 0.444,
     "rsi": 0.0
    },
-   "price": 841.37,
+   "price": 817.01,
    "shock": false,
    "reasons": [
-    "20d -8.8%, 60d -17.7% (momentum rank -0.58)",
-    "trend 0/4 (price vs 20/50/200-day avg)",
-    "RSI 46",
-    "history: 27 similar setups, 44% rose, avg -0.92% over next 5d",
-    "news -0.01 from 7 headlines \u2014 \"Goldman Sachs Analysts Assess Eurozone Sovereign Debt Contagion Risk\""
+    "20d -5.9%, 60d -12.2% (momentum rank -0.58)",
+    "trend 1/4 (price vs 20/50/200-day avg)",
+    "RSI 48",
+    "history: 30 similar setups, 40% rose, avg -1.30% over next 5d",
+    "news +0.30 from 8 headlines \u2014 \"Goldman Sachs Downgrades Bright Horizons Family Solutions to Neutral\""
    ]
   },
   {
-   "symbol": "COIN",
-   "score": -0.5719,
+   "symbol": "CAT",
+   "score": -0.3461,
    "parts": {
-    "momentum": -0.947,
-    "trend": -1.0,
-    "history": -0.387,
-    "news": 0.265,
+    "momentum": -0.737,
+    "trend": -0.5,
+    "history": 0.0,
+    "news": 0.0,
     "rsi": 0.0
    },
-   "price": 99.825,
+   "price": 566.74,
    "shock": false,
    "reasons": [
-    "20d -34.1%, 60d -42.9% (momentum rank -0.95)",
+    "20d +1.4%, 60d -30.0% (momentum rank -0.74)",
+    "trend 1/4 (price vs 20/50/200-day avg)",
+    "RSI 48",
+    "history: too few similar setups",
+    "news: none in 24h"
+   ]
+  },
+  {
+   "symbol": "MSFT",
+   "score": -0.4054,
+   "parts": {
+    "momentum": -0.789,
+    "trend": -0.5,
+    "history": -0.576,
+    "news": 0.477,
+    "rsi": 0.0
+   },
+   "price": 441.325,
+   "shock": false,
+   "reasons": [
+    "20d -13.0%, 60d -11.7% (momentum rank -0.79)",
+    "trend 1/4 (price vs 20/50/200-day avg)",
+    "RSI 38",
+    "history: 70 similar setups, 37% rose, avg -1.28% over next 5d",
+    "news +0.32 from 1 headlines \u2014 \"Microsoft and Bosch Expand Collaboration on AI-Powered Vehicle Cockpit\""
+   ]
+  },
+  {
+   "symbol": "UPRO",
+   "score": -0.4107,
+   "parts": {
+    "momentum": -0.316,
+    "trend": -1.0,
+    "history": -0.33,
+    "news": 0.0,
+    "rsi": 0.0
+   },
+   "price": 114.89,
+   "shock": false,
+   "reasons": [
+    "20d -8.4%, 60d -23.6% (momentum rank -0.32)",
     "trend 0/4 (price vs 20/50/200-day avg)",
-    "RSI 31",
-    "history: 86 similar setups, 42% rose, avg -0.90% over next 5d",
-    "news +0.18 from 3 headlines \u2014 \"California Attorney General Files Amicus Briefs Supporting State Regulation of Prediction \""
+    "RSI 45",
+    "history: 53 similar setups, 42% rose, avg -0.64% over next 5d",
+    "news: none in 24h"
    ]
   },
   {
    "symbol": "GLD",
-   "score": -0.5981,
+   "score": -0.422,
    "parts": {
-    "momentum": -0.789,
-    "trend": -1.0,
-    "history": -0.556,
+    "momentum": -0.526,
+    "trend": -0.5,
+    "history": -0.696,
     "news": 0.0,
     "rsi": 0.0
    },
-   "price": 344.855,
+   "price": 340.19,
    "shock": false,
    "reasons": [
-    "20d -7.4%, 60d -14.5% (momentum rank -0.79)",
+    "20d -0.3%, 60d -13.4% (momentum rank -0.53)",
+    "trend 1/4 (price vs 20/50/200-day avg)",
+    "RSI 47",
+    "history: 39 similar setups, 31% rose, avg -1.24% over next 5d",
+    "news: none in 24h"
+   ]
+  },
+  {
+   "symbol": "GOOGL",
+   "score": -0.4399,
+   "parts": {
+    "momentum": -0.368,
+    "trend": -1.0,
+    "history": -0.397,
+    "news": 0.0,
+    "rsi": 0.0
+   },
+   "price": 278.4,
+   "shock": false,
+   "reasons": [
+    "20d -1.4%, 60d -17.5% (momentum rank -0.37)",
     "trend 0/4 (price vs 20/50/200-day avg)",
     "RSI 47",
-    "history: 34 similar setups, 35% rose, avg -1.05% over next 5d",
+    "history: 35 similar setups, 40% rose, avg -0.79% over next 5d",
     "news: none in 24h"
    ]
   },
   {
    "symbol": "NFLX",
-   "score": -0.7158,
+   "score": -0.4523,
    "parts": {
-    "momentum": -1.0,
-    "trend": -1.0,
-    "history": -0.599,
-    "news": -0.307,
+    "momentum": -0.632,
+    "trend": -0.5,
+    "history": 0.0,
+    "news": -0.919,
     "rsi": 0.0
    },
-   "price": 59.025,
+   "price": 60.35,
    "shock": false,
    "reasons": [
-    "20d -11.1%, 60d -22.4% (momentum rank -1.00)",
+    "20d +0.9%, 60d -15.4% (momentum rank -0.63)",
+    "trend 1/4 (price vs 20/50/200-day avg)",
+    "RSI 48",
+    "history: too few similar setups",
+    "news -0.61 from 1 headlines \u2014 \"JPMorgan Maintains Overweight Rating on Netflix\""
+   ]
+  },
+  {
+   "symbol": "CRM",
+   "score": -0.4664,
+   "parts": {
+    "momentum": -1.0,
+    "trend": -0.5,
+    "history": -0.184,
+    "news": 0.17,
+    "rsi": -0.3
+   },
+   "price": 158.18,
+   "shock": false,
+   "reasons": [
+    "20d -16.7%, 60d -33.2% (momentum rank -1.00)",
+    "trend 1/4 (price vs 20/50/200-day avg)",
+    "RSI 24",
+    "history: 31 similar setups, 48% rose, avg -0.61% over next 5d",
+    "news +0.11 from 2 headlines \u2014 \"Salesforce Announces Significant Investment in Swiss Operations\""
+   ]
+  },
+  {
+   "symbol": "UBER",
+   "score": -0.4764,
+   "parts": {
+    "momentum": -0.947,
+    "trend": -1.0,
+    "history": 0.149,
+    "news": 0.187,
+    "rsi": 0.0
+   },
+   "price": 59.42,
+   "shock": false,
+   "reasons": [
+    "20d -13.6%, 60d -14.4% (momentum rank -0.95)",
     "trend 0/4 (price vs 20/50/200-day avg)",
-    "RSI 39",
-    "history: 112 similar setups, 33% rose, avg -1.04% over next 5d",
-    "news -0.20 from 2 headlines \u2014 \"Netflix Resolves Global Intellectual Property Dispute with DivX, LLC\""
+    "RSI 33",
+    "history: 85 similar setups, 54% rose, avg +0.27% over next 5d",
+    "news +0.12 from 5 headlines \u2014 \"Uber Reportedly Considering New Credit Card for Uber One Members\""
+   ]
+  },
+  {
+   "symbol": "NVDA",
+   "score": -0.5192,
+   "parts": {
+    "momentum": -0.263,
+    "trend": -1.0,
+    "history": -0.605,
+    "news": -0.461,
+    "rsi": 0.0
+   },
+   "price": 137.39,
+   "shock": false,
+   "reasons": [
+    "20d -8.8%, 60d -39.0% (momentum rank -0.26)",
+    "trend 0/4 (price vs 20/50/200-day avg)",
+    "RSI 44",
+    "history: 52 similar setups, 44% rose, avg -1.96% over next 5d",
+    "news -0.31 from 3 headlines \u2014 \"Reported Theft of NVIDIA Chips from Foxconn Subsidiary in Taiwan\""
+   ]
+  },
+  {
+   "symbol": "COIN",
+   "score": -0.533,
+   "parts": {
+    "momentum": -0.895,
+    "trend": -1.0,
+    "history": -0.647,
+    "news": 0.766,
+    "rsi": 0.0
+   },
+   "price": 92.55,
+   "shock": false,
+   "reasons": [
+    "20d -16.3%, 60d -53.3% (momentum rank -0.89)",
+    "trend 0/4 (price vs 20/50/200-day avg)",
+    "RSI 37",
+    "history: 87 similar setups, 38% rose, avg -1.62% over next 5d",
+    "news +0.51 from 1 headlines \u2014 \"FreeCast Integrates Coinbase Debit Cards for MediaPay Streaming Payments\""
    ]
   }
  ],
