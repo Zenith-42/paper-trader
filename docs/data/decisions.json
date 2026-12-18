@@ -1,5 +1,41 @@
 [
  {
+  "t": "2026-12-18T13:00:31-05:00",
+  "side": "buy",
+  "symbol": "AMD",
+  "usd": 15349.09,
+  "price": 511.69,
+  "status": "pending_new",
+  "why": "Rank #1 with score +0.55",
+  "error": null,
+  "score": 0.5505,
+  "reasons": [
+   "20d +4.6%, 60d -18.7% (momentum rank +0.00)",
+   "trend 4/4 (price vs 20/50/200-day avg)",
+   "RSI 57",
+   "history: 59 similar setups, 58% rose, avg +2.77% over next 5d",
+   "news +0.81 from 2 headlines \u2014 \"Advanced Micro Devices Insider Sold Shares Worth $4,165,304\""
+  ]
+ },
+ {
+  "t": "2026-12-18T13:00:31-05:00",
+  "side": "sell",
+  "symbol": "XLV",
+  "usd": 15436.57,
+  "price": 178.36,
+  "status": "pending_new",
+  "why": "Dropped to rank #14 (keep if top 10)",
+  "error": null,
+  "score": 0.1895,
+  "reasons": [
+   "20d +0.5%, 60d +5.0% (momentum rank +0.63)",
+   "trend 2/4 (price vs 20/50/200-day avg)",
+   "RSI 44",
+   "history: too few similar setups",
+   "news: none in 24h"
+  ]
+ },
+ {
   "t": "2026-12-17T13:16:34-05:00",
   "side": "buy",
   "symbol": "ANET",
