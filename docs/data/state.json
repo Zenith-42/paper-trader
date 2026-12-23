@@ -1,557 +1,597 @@
 {
- "updated": "2026-12-22T14:51:08-05:00",
- "equity": 99332.86,
- "cash": 9895.66,
+ "updated": "2026-12-23T14:30:02-05:00",
+ "equity": 100206.51,
+ "cash": 4012.35,
  "start_equity": 99989.81,
  "highs": {
-  "AMZN": 272.06,
-  "ANET": 225.79,
+  "AMZN": 272.24,
+  "ANET": 230.51,
   "COST": 1103.38,
   "LLY": 1411.475,
-  "PLTR": 204.5616,
-  "TSLA": 391.945
+  "META": 730.51,
+  "PLTR": 207.4999
  },
  "positions": [
   {
    "symbol": "PLTR",
    "qty": 86.9661,
-   "value": 17789.9187,
+   "value": 18045.4511,
    "entry": 183.5959,
-   "price": 204.5616,
-   "pl": 0.1142,
-   "score": 0.6683,
+   "price": 207.4999,
+   "pl": 0.1302,
+   "score": 0.5912,
    "reasons": [
-    "20d +28.4%, 60d +9.1% (momentum rank +1.00)",
+    "20d +28.7%, 60d +10.9% (momentum rank +0.95)",
     "trend 4/4 (price vs 20/50/200-day avg)",
-    "RSI 66",
-    "history: 50 similar setups, 52% rose, avg -0.49% over next 5d",
-    "news +0.60 from 1 headlines \u2014 \"Palantir Technologies CFO David A. Glazer Sells Shares\""
+    "RSI 68",
+    "history: 51 similar setups, 53% rose, avg -0.22% over next 5d",
+    "news +0.25 from 1 headlines \u2014 \"Palantir Faces Increasing Resistance in European Government Adoption\""
    ]
   },
   {
    "symbol": "AMZN",
    "qty": 63.5892,
-   "value": 17300.0856,
+   "value": 17311.5317,
    "entry": 251.6148,
-   "price": 272.06,
-   "pl": 0.0813,
-   "score": 0.2911,
+   "price": 272.24,
+   "pl": 0.082,
+   "score": 0.4531,
    "reasons": [
-    "20d +6.5%, 60d +10.5% (momentum rank +0.74)",
+    "20d +7.9%, 60d +10.4% (momentum rank +0.74)",
     "trend 4/4 (price vs 20/50/200-day avg)",
     "RSI 62",
-    "history: 44 similar setups, 25% rose, avg -2.64% over next 5d",
-    "news: none in 24h"
+    "history: 50 similar setups, 28% rose, avg -2.58% over next 5d",
+    "news +0.73 from 2 headlines \u2014 \"Amazon Web Services Awards Additional Grant Funding to Change Agents Corporation\""
    ]
   },
   {
    "symbol": "ANET",
    "qty": 70.1841,
-   "value": 15837.3906,
+   "value": 16178.1343,
    "entry": 216.188,
-   "price": 225.655,
-   "pl": 0.0438,
-   "score": 0.3637,
+   "price": 230.51,
+   "pl": 0.0662,
+   "score": 0.4141,
    "reasons": [
-    "20d +26.6%, 60d +10.1% (momentum rank +0.84)",
+    "20d +36.8%, 60d +13.7% (momentum rank +1.00)",
     "trend 4/4 (price vs 20/50/200-day avg)",
-    "RSI 66",
-    "history: 77 similar setups, 40% rose, avg -2.76% over next 5d",
+    "RSI 68",
+    "history: 78 similar setups, 41% rose, avg -2.56% over next 5d",
     "news: none in 24h"
    ]
   },
   {
    "symbol": "COST",
    "qty": 14.6744,
-   "value": 15321.1501,
+   "value": 15371.7769,
    "entry": 1090.33,
-   "price": 1044.07,
-   "pl": -0.0424,
-   "score": 0.4187,
+   "price": 1047.52,
+   "pl": -0.0393,
+   "score": 0.3818,
    "reasons": [
-    "20d -2.2%, 60d +16.5% (momentum rank +0.95)",
+    "20d -4.0%, 60d +16.7% (momentum rank +0.79)",
     "trend 3/4 (price vs 20/50/200-day avg)",
-    "RSI 49",
+    "RSI 50",
     "history: too few similar setups",
-    "news +0.04 from 4 headlines \u2014 \"Costco Wholesale Corporation Announces Exclusive Cur\u00e9l Skincare Offering\""
+    "news +0.00 from 1 headlines"
    ]
   },
   {
    "symbol": "LLY",
    "qty": 11.3336,
-   "value": 14957.8084,
+   "value": 15097.3817,
    "entry": 1411.73,
-   "price": 1319.775,
-   "pl": -0.0651,
-   "score": 0.331,
+   "price": 1332.09,
+   "pl": -0.0564,
+   "score": 0.3325,
    "reasons": [
-    "20d -3.3%, 60d +11.5% (momentum rank +0.63)",
+    "20d -5.4%, 60d +12.6% (momentum rank +0.63)",
     "trend 2/4 (price vs 20/50/200-day avg)",
-    "RSI 40",
-    "history: 42 similar setups, 62% rose, avg +1.88% over next 5d",
+    "RSI 43",
+    "history: 43 similar setups, 63% rose, avg +1.84% over next 5d",
     "news: none in 24h"
    ]
   },
   {
-   "symbol": "TSLA",
-   "qty": 21.0,
-   "value": 8230.845,
-   "entry": 392.0,
-   "price": 391.945,
-   "pl": -0.0001,
-   "score": 0.5934,
+   "symbol": "META",
+   "qty": 19.4246,
+   "value": 14189.8836,
+   "entry": 730.69,
+   "price": 730.51,
+   "pl": -0.0002,
+   "score": 0.501,
    "reasons": [
-    "20d +1.7%, 60d +9.6% (momentum rank +0.53)",
+    "20d +24.0%, 60d -1.0% (momentum rank +0.68)",
     "trend 4/4 (price vs 20/50/200-day avg)",
-    "RSI 55",
-    "history: 27 similar setups, 63% rose, avg +0.86% over next 5d",
-    "news +0.31 from 5 headlines \u2014 \"FP Markets Extends Trading Hours for Tesla Share CFDs\""
+    "RSI 68",
+    "history: 54 similar setups, 46% rose, avg -1.03% over next 5d",
+    "news +0.50 from 2 headlines \u2014 \"UK Competition and Markets Authority Welcomes Meta's Updated Publisher Terms Plan\""
    ]
   }
  ],
  "scores": [
   {
    "symbol": "PLTR",
-   "score": 0.6683,
-   "parts": {
-    "momentum": 1.0,
-    "trend": 1.0,
-    "history": -0.083,
-    "news": 0.899,
-    "rsi": 0.0
-   },
-   "price": 204.6,
-   "shock": false,
-   "reasons": [
-    "20d +28.4%, 60d +9.1% (momentum rank +1.00)",
-    "trend 4/4 (price vs 20/50/200-day avg)",
-    "RSI 66",
-    "history: 50 similar setups, 52% rose, avg -0.49% over next 5d",
-    "news +0.60 from 1 headlines \u2014 \"Palantir Technologies CFO David A. Glazer Sells Shares\""
-   ]
-  },
-  {
-   "symbol": "TSLA",
-   "score": 0.5934,
-   "parts": {
-    "momentum": 0.526,
-    "trend": 1.0,
-    "history": 0.475,
-    "news": 0.47,
-    "rsi": 0.2
-   },
-   "price": 391.935,
-   "shock": false,
-   "reasons": [
-    "20d +1.7%, 60d +9.6% (momentum rank +0.53)",
-    "trend 4/4 (price vs 20/50/200-day avg)",
-    "RSI 55",
-    "history: 27 similar setups, 63% rose, avg +0.86% over next 5d",
-    "news +0.31 from 5 headlines \u2014 \"FP Markets Extends Trading Hours for Tesla Share CFDs\""
-   ]
-  },
-  {
-   "symbol": "COST",
-   "score": 0.4187,
+   "score": 0.5912,
    "parts": {
     "momentum": 0.947,
-    "trend": 0.5,
-    "history": 0.0,
-    "news": 0.063,
-    "rsi": 0.0
-   },
-   "price": 1044.06,
-   "shock": false,
-   "reasons": [
-    "20d -2.2%, 60d +16.5% (momentum rank +0.95)",
-    "trend 3/4 (price vs 20/50/200-day avg)",
-    "RSI 49",
-    "history: too few similar setups",
-    "news +0.04 from 4 headlines \u2014 \"Costco Wholesale Corporation Announces Exclusive Cur\u00e9l Skincare Offering\""
-   ]
-  },
-  {
-   "symbol": "AVGO",
-   "score": 0.4135,
-   "parts": {
-    "momentum": 0.789,
-    "trend": 0.5,
-    "history": -0.592,
-    "news": 1.0,
-    "rsi": 0.2
-   },
-   "price": 388.4,
-   "shock": false,
-   "reasons": [
-    "20d +24.1%, 60d +11.3% (momentum rank +0.79)",
-    "trend 3/4 (price vs 20/50/200-day avg)",
-    "RSI 64",
-    "history: 38 similar setups, 34% rose, avg -1.10% over next 5d",
-    "news +0.68 from 1 headlines \u2014 \"Wells Fargo Names Broadcom a Top Pick for 2027\""
-   ]
-  },
-  {
-   "symbol": "ANET",
-   "score": 0.3637,
-   "parts": {
-    "momentum": 0.842,
     "trend": 1.0,
-    "history": -0.695,
-    "news": 0.0,
+    "history": 0.004,
+    "news": 0.375,
     "rsi": 0.0
    },
-   "price": 225.66,
+   "price": 207.39,
    "shock": false,
    "reasons": [
-    "20d +26.6%, 60d +10.1% (momentum rank +0.84)",
+    "20d +28.7%, 60d +10.9% (momentum rank +0.95)",
     "trend 4/4 (price vs 20/50/200-day avg)",
-    "RSI 66",
-    "history: 77 similar setups, 40% rose, avg -2.76% over next 5d",
-    "news: none in 24h"
-   ]
-  },
-  {
-   "symbol": "GE",
-   "score": 0.3402,
-   "parts": {
-    "momentum": 0.684,
-    "trend": 0.5,
-    "history": -0.195,
-    "news": 0.192,
-    "rsi": 0.2
-   },
-   "price": 347.04,
-   "shock": false,
-   "reasons": [
-    "20d +8.0%, 60d +9.2% (momentum rank +0.68)",
-    "trend 3/4 (price vs 20/50/200-day avg)",
-    "RSI 58",
-    "history: 67 similar setups, 46% rose, avg -0.48% over next 5d",
-    "news +0.13 from 1 headlines \u2014 \"GE Aerospace Initiates GE9X Engine Redesign Following Testing Setback\""
+    "RSI 68",
+    "history: 51 similar setups, 53% rose, avg -0.22% over next 5d",
+    "news +0.25 from 1 headlines \u2014 \"Palantir Faces Increasing Resistance in European Government Adoption\""
    ]
   },
   {
    "symbol": "META",
-   "score": 0.3381,
+   "score": 0.501,
    "parts": {
-    "momentum": 0.895,
+    "momentum": 0.684,
     "trend": 1.0,
-    "history": -0.547,
-    "news": -0.473,
+    "history": -0.331,
+    "news": 0.746,
     "rsi": 0.0
    },
-   "price": 732.49,
+   "price": 730.8,
    "shock": false,
    "reasons": [
-    "20d +22.7%, 60d +2.4% (momentum rank +0.89)",
+    "20d +24.0%, 60d -1.0% (momentum rank +0.68)",
     "trend 4/4 (price vs 20/50/200-day avg)",
     "RSI 68",
-    "history: 50 similar setups, 42% rose, avg -1.55% over next 5d",
-    "news -0.32 from 5 headlines \u2014 \"Meta Platforms Faces India Scrutiny Over Decision to Bar Rival AI Agents From WhatsApp\""
-   ]
-  },
-  {
-   "symbol": "LLY",
-   "score": 0.331,
-   "parts": {
-    "momentum": 0.632,
-    "trend": 0.0,
-    "history": 0.708,
-    "news": 0.0,
-    "rsi": 0.0
-   },
-   "price": 1319.76,
-   "shock": false,
-   "reasons": [
-    "20d -3.3%, 60d +11.5% (momentum rank +0.63)",
-    "trend 2/4 (price vs 20/50/200-day avg)",
-    "RSI 40",
-    "history: 42 similar setups, 62% rose, avg +1.88% over next 5d",
-    "news: none in 24h"
+    "history: 54 similar setups, 46% rose, avg -1.03% over next 5d",
+    "news +0.50 from 2 headlines \u2014 \"UK Competition and Markets Authority Welcomes Meta's Updated Publisher Terms Plan\""
    ]
   },
   {
    "symbol": "AMZN",
-   "score": 0.2911,
+   "score": 0.4531,
    "parts": {
     "momentum": 0.737,
     "trend": 1.0,
-    "history": -1.0,
-    "news": 0.0,
+    "history": -0.94,
+    "news": 1.0,
     "rsi": 0.2
    },
-   "price": 272.07,
+   "price": 272.225,
    "shock": false,
    "reasons": [
-    "20d +6.5%, 60d +10.5% (momentum rank +0.74)",
+    "20d +7.9%, 60d +10.4% (momentum rank +0.74)",
     "trend 4/4 (price vs 20/50/200-day avg)",
     "RSI 62",
-    "history: 44 similar setups, 25% rose, avg -2.64% over next 5d",
+    "history: 50 similar setups, 28% rose, avg -2.58% over next 5d",
+    "news +0.73 from 2 headlines \u2014 \"Amazon Web Services Awards Additional Grant Funding to Change Agents Corporation\""
+   ]
+  },
+  {
+   "symbol": "GE",
+   "score": 0.4387,
+   "parts": {
+    "momentum": 0.842,
+    "trend": 0.5,
+    "history": -0.168,
+    "news": 0.498,
+    "rsi": 0.2
+   },
+   "price": 354.79,
+   "shock": false,
+   "reasons": [
+    "20d +11.6%, 60d +11.8% (momentum rank +0.84)",
+    "trend 3/4 (price vs 20/50/200-day avg)",
+    "RSI 61",
+    "history: 66 similar setups, 47% rose, avg -0.43% over next 5d",
+    "news +0.33 from 2 headlines \u2014 \"Eva Airways Purchases GE Genx-1B74/75 Backup Generators\""
+   ]
+  },
+  {
+   "symbol": "ANET",
+   "score": 0.4141,
+   "parts": {
+    "momentum": 1.0,
+    "trend": 1.0,
+    "history": -0.679,
+    "news": 0.0,
+    "rsi": 0.0
+   },
+   "price": 230.57,
+   "shock": false,
+   "reasons": [
+    "20d +36.8%, 60d +13.7% (momentum rank +1.00)",
+    "trend 4/4 (price vs 20/50/200-day avg)",
+    "RSI 68",
+    "history: 78 similar setups, 41% rose, avg -2.56% over next 5d",
     "news: none in 24h"
    ]
   },
   {
-   "symbol": "AAPL",
-   "score": 0.2861,
+   "symbol": "COST",
+   "score": 0.3818,
    "parts": {
-    "momentum": 0.211,
-    "trend": 0.0,
-    "history": 0.967,
-    "news": 0.197,
-    "rsi": 0.0
-   },
-   "price": 341.73,
-   "shock": false,
-   "reasons": [
-    "20d -2.1%, 60d +1.1% (momentum rank +0.21)",
-    "trend 2/4 (price vs 20/50/200-day avg)",
-    "RSI 49",
-    "history: 15 similar setups, 73% rose, avg +2.48% over next 5d",
-    "news +0.13 from 5 headlines \u2014 \"Apple Releases macOS Security Updates\""
-   ]
-  },
-  {
-   "symbol": "XLE",
-   "score": 0.2713,
-   "parts": {
-    "momentum": 0.421,
+    "momentum": 0.789,
     "trend": 0.5,
     "history": 0.0,
     "news": 0.0,
     "rsi": 0.2
    },
-   "price": 61.48,
+   "price": 1047.72,
    "shock": false,
    "reasons": [
-    "20d +3.4%, 60d -0.3% (momentum rank +0.42)",
+    "20d -4.0%, 60d +16.7% (momentum rank +0.79)",
     "trend 3/4 (price vs 20/50/200-day avg)",
-    "RSI 52",
+    "RSI 50",
     "history: too few similar setups",
-    "news: none in 24h"
-   ]
-  },
-  {
-   "symbol": "XLV",
-   "score": 0.2374,
-   "parts": {
-    "momentum": 0.579,
-    "trend": 0.0,
-    "history": 0.319,
-    "news": 0.0,
-    "rsi": 0.0
-   },
-   "price": 178.475,
-   "shock": false,
-   "reasons": [
-    "20d -0.1%, 60d +4.6% (momentum rank +0.58)",
-    "trend 2/4 (price vs 20/50/200-day avg)",
-    "RSI 46",
-    "history: 18 similar setups, 61% rose, avg +0.39% over next 5d",
-    "news: none in 24h"
-   ]
-  },
-  {
-   "symbol": "AMD",
-   "score": 0.2264,
-   "parts": {
-    "momentum": -0.105,
-    "trend": 0.5,
-    "history": 0.0,
-    "news": 0.753,
-    "rsi": 0.2
-   },
-   "price": 471.2,
-   "shock": false,
-   "reasons": [
-    "20d +3.9%, 60d -22.5% (momentum rank -0.11)",
-    "trend 3/4 (price vs 20/50/200-day avg)",
-    "RSI 51",
-    "history: too few similar setups",
-    "news +0.50 from 2 headlines \u2014 \"US Congress Passes New Export Restrictions on Advanced Microchips\""
+    "news +0.00 from 1 headlines"
    ]
   },
   {
    "symbol": "XLF",
-   "score": 0.2074,
+   "score": 0.3682,
    "parts": {
-    "momentum": 0.368,
-    "trend": 0.0,
+    "momentum": 0.421,
+    "trend": 0.5,
     "history": 0.484,
     "news": 0.0,
-    "rsi": 0.0
+    "rsi": 0.2
    },
-   "price": 55.085,
+   "price": 55.475,
    "shock": false,
    "reasons": [
-    "20d -0.6%, 60d +2.0% (momentum rank +0.37)",
-    "trend 2/4 (price vs 20/50/200-day avg)",
-    "RSI 49",
+    "20d -0.7%, 60d +3.1% (momentum rank +0.42)",
+    "trend 3/4 (price vs 20/50/200-day avg)",
+    "RSI 51",
     "history: 17 similar setups, 65% rose, avg +0.76% over next 5d",
     "news: none in 24h"
    ]
   },
   {
-   "symbol": "XOM",
-   "score": 0.2039,
+   "symbol": "LLY",
+   "score": 0.3325,
    "parts": {
-    "momentum": 0.263,
-    "trend": 0.5,
-    "history": 0.0,
+    "momentum": 0.632,
+    "trend": 0.0,
+    "history": 0.715,
     "news": 0.0,
     "rsi": 0.0
    },
-   "price": 158.83,
+   "price": 1332.02,
    "shock": false,
    "reasons": [
-    "20d +1.2%, 60d -1.7% (momentum rank +0.26)",
+    "20d -5.4%, 60d +12.6% (momentum rank +0.63)",
+    "trend 2/4 (price vs 20/50/200-day avg)",
+    "RSI 43",
+    "history: 43 similar setups, 63% rose, avg +1.84% over next 5d",
+    "news: none in 24h"
+   ]
+  },
+  {
+   "symbol": "AVGO",
+   "score": 0.2961,
+   "parts": {
+    "momentum": 0.895,
+    "trend": 0.5,
+    "history": -0.486,
+    "news": 0.0,
+    "rsi": 0.0
+   },
+   "price": 395.785,
+   "shock": false,
+   "reasons": [
+    "20d +31.7%, 60d +11.7% (momentum rank +0.89)",
     "trend 3/4 (price vs 20/50/200-day avg)",
-    "RSI 50",
+    "RSI 66",
+    "history: 39 similar setups, 36% rose, avg -0.82% over next 5d",
+    "news +0.00 from 1 headlines"
+   ]
+  },
+  {
+   "symbol": "XLE",
+   "score": 0.2555,
+   "parts": {
+    "momentum": 0.368,
+    "trend": 0.5,
+    "history": 0.0,
+    "news": 0.0,
+    "rsi": 0.2
+   },
+   "price": 61.65,
+   "shock": false,
+   "reasons": [
+    "20d +2.7%, 60d +0.9% (momentum rank +0.37)",
+    "trend 3/4 (price vs 20/50/200-day avg)",
+    "RSI 53",
     "history: too few similar setups",
     "news: none in 24h"
+   ]
+  },
+  {
+   "symbol": "TSLA",
+   "score": 0.2361,
+   "parts": {
+    "momentum": 0.579,
+    "trend": 1.0,
+    "history": -1.0,
+    "news": -0.051,
+    "rsi": 0.2
+   },
+   "price": 394.0,
+   "shock": false,
+   "reasons": [
+    "20d +2.4%, 60d +11.7% (momentum rank +0.58)",
+    "trend 4/4 (price vs 20/50/200-day avg)",
+    "RSI 56",
+    "history: 48 similar setups, 21% rose, avg -3.61% over next 5d",
+    "news -0.03 from 3 headlines \u2014 \"Tesla Faces Lawsuit Over 2025 Fatal Crash in Illinois\""
+   ]
+  },
+  {
+   "symbol": "XLV",
+   "score": 0.2216,
+   "parts": {
+    "momentum": 0.526,
+    "trend": 0.0,
+    "history": 0.319,
+    "news": 0.0,
+    "rsi": 0.0
+   },
+   "price": 179.77,
+   "shock": false,
+   "reasons": [
+    "20d -2.3%, 60d +5.7% (momentum rank +0.53)",
+    "trend 2/4 (price vs 20/50/200-day avg)",
+    "RSI 50",
+    "history: 18 similar setups, 61% rose, avg +0.39% over next 5d",
+    "news: none in 24h"
+   ]
+  },
+  {
+   "symbol": "XOM",
+   "score": 0.2082,
+   "parts": {
+    "momentum": 0.211,
+    "trend": 0.5,
+    "history": 0.0,
+    "news": 0.0,
+    "rsi": 0.2
+   },
+   "price": 159.41,
+   "shock": false,
+   "reasons": [
+    "20d +0.7%, 60d -0.6% (momentum rank +0.21)",
+    "trend 3/4 (price vs 20/50/200-day avg)",
+    "RSI 51",
+    "history: too few similar setups",
+    "news: none in 24h"
+   ]
+  },
+  {
+   "symbol": "AMD",
+   "score": 0.1896,
+   "parts": {
+    "momentum": 0.105,
+    "trend": 0.5,
+    "history": -0.49,
+    "news": 0.741,
+    "rsi": 0.2
+   },
+   "price": 478.33,
+   "shock": false,
+   "reasons": [
+    "20d +15.7%, 60d -21.3% (momentum rank +0.11)",
+    "trend 3/4 (price vs 20/50/200-day avg)",
+    "RSI 52",
+    "history: 15 similar setups, 40% rose, avg -1.16% over next 5d",
+    "news +0.49 from 1 headlines \u2014 \"HCLTech Launches AMD AI Factory Hub in Chennai\""
    ]
   },
   {
    "symbol": "ORCL",
-   "score": 0.0924,
+   "score": 0.1681,
    "parts": {
-    "momentum": 0.158,
-    "trend": -0.5,
-    "history": 0.0,
-    "news": 1.0,
+    "momentum": -0.105,
+    "trend": 0.0,
+    "history": 0.303,
+    "news": 0.794,
     "rsi": 0.2
    },
-   "price": 117.525,
+   "price": 118.28,
    "shock": false,
    "reasons": [
-    "20d +3.4%, 60d -11.0% (momentum rank +0.16)",
-    "trend 1/4 (price vs 20/50/200-day avg)",
-    "RSI 56",
-    "history: too few similar setups",
-    "news +0.84 from 1 headlines \u2014 \"Oracle Joins Board of SAIL\""
+    "20d +8.0%, 60d -13.8% (momentum rank -0.11)",
+    "trend 2/4 (price vs 20/50/200-day avg)",
+    "RSI 57",
+    "history: 37 similar setups, 46% rose, avg +1.54% over next 5d",
+    "news +0.53 from 4 headlines \u2014 \"Oracle Commodity Holding Corp. Announces Amendment to Outstanding Warrants\""
    ]
   },
   {
    "symbol": "SPY",
-   "score": 0.0358,
-   "parts": {
-    "momentum": 0.053,
-    "trend": 0.0,
-    "history": 0.0,
-    "news": 0.0,
-    "rsi": 0.2
-   },
-   "price": 727.34,
-   "shock": false,
-   "reasons": [
-    "20d +1.0%, 60d -4.7% (momentum rank +0.05)",
-    "trend 2/4 (price vs 20/50/200-day avg)",
-    "RSI 52",
-    "history: too few similar setups",
-    "news: none in 24h"
-   ]
-  },
-  {
-   "symbol": "NFLX",
-   "score": 0.0215,
-   "parts": {
-    "momentum": 0.316,
-    "trend": 0.0,
-    "history": -0.466,
-    "news": 0.0,
-    "rsi": 0.2
-   },
-   "price": 63.425,
-   "shock": false,
-   "reasons": [
-    "20d +9.2%, 60d -8.4% (momentum rank +0.32)",
-    "trend 2/4 (price vs 20/50/200-day avg)",
-    "RSI 58",
-    "history: 27 similar setups, 37% rose, avg -0.83% over next 5d",
-    "news: none in 24h"
-   ]
-  },
-  {
-   "symbol": "MU",
-   "score": -0.0496,
+   "score": 0.145,
    "parts": {
     "momentum": 0.0,
-    "trend": -0.5,
-    "history": 0.0,
-    "news": 0.369,
-    "rsi": 0.2
-   },
-   "price": 769.12,
-   "shock": false,
-   "reasons": [
-    "20d +8.7%, 60d -27.0% (momentum rank +0.00)",
-    "trend 1/4 (price vs 20/50/200-day avg)",
-    "RSI 51",
-    "history: too few similar setups",
-    "news +0.25 from 2 headlines \u2014 \"Semiconductor Stocks Decline Following Export-Controls Legislation\""
-   ]
-  },
-  {
-   "symbol": "ARKK",
-   "score": -0.0734,
-   "parts": {
-    "momentum": 0.105,
-    "trend": -0.5,
+    "trend": 0.5,
     "history": 0.0,
     "news": 0.0,
     "rsi": 0.2
    },
-   "price": 75.47,
+   "price": 732.645,
    "shock": false,
    "reasons": [
-    "20d +8.8%, 60d -15.4% (momentum rank +0.11)",
-    "trend 1/4 (price vs 20/50/200-day avg)",
+    "20d +2.3%, 60d -3.8% (momentum rank +0.00)",
+    "trend 3/4 (price vs 20/50/200-day avg)",
     "RSI 54",
     "history: too few similar setups",
     "news: none in 24h"
    ]
   },
   {
-   "symbol": "TLT",
-   "score": -0.0906,
+   "symbol": "MU",
+   "score": 0.0293,
    "parts": {
-    "momentum": 0.474,
-    "trend": -1.0,
-    "history": 0.086,
-    "news": 0.0,
-    "rsi": 0.0
+    "momentum": 0.053,
+    "trend": -0.5,
+    "history": 0.0,
+    "news": 0.79,
+    "rsi": 0.2
    },
-   "price": 79.87,
+   "price": 769.135,
    "shock": false,
    "reasons": [
-    "20d -1.4%, 60d +3.3% (momentum rank +0.47)",
-    "trend 0/4 (price vs 20/50/200-day avg)",
-    "RSI 45",
-    "history: 77 similar setups, 52% rose, avg +0.19% over next 5d",
+    "20d +22.1%, 60d -27.8% (momentum rank +0.05)",
+    "trend 1/4 (price vs 20/50/200-day avg)",
+    "RSI 51",
+    "history: too few similar setups",
+    "news +0.53 from 1 headlines \u2014 \"Phillip Securities Adjusts Price Target on Micron Technology to $1,800 From $1,950\""
+   ]
+  },
+  {
+   "symbol": "NFLX",
+   "score": 0.0058,
+   "parts": {
+    "momentum": 0.263,
+    "trend": 0.0,
+    "history": -0.466,
+    "news": 0.0,
+    "rsi": 0.2
+   },
+   "price": 64.495,
+   "shock": false,
+   "reasons": [
+    "20d +9.6%, 60d -8.3% (momentum rank +0.26)",
+    "trend 2/4 (price vs 20/50/200-day avg)",
+    "RSI 61",
+    "history: 27 similar setups, 37% rose, avg -0.83% over next 5d",
     "news: none in 24h"
    ]
   },
   {
-   "symbol": "UNH",
-   "score": -0.1408,
+   "symbol": "QQQ",
+   "score": -0.0071,
    "parts": {
     "momentum": -0.053,
-    "trend": -0.5,
-    "history": 0.0,
+    "trend": 0.0,
+    "history": -0.057,
     "news": 0.0,
-    "rsi": 0.0
+    "rsi": 0.2
    },
-   "price": 345.08,
+   "price": 674.71,
    "shock": false,
    "reasons": [
-    "20d +3.3%, 60d -8.1% (momentum rank -0.05)",
-    "trend 1/4 (price vs 20/50/200-day avg)",
-    "RSI 42",
-    "history: too few similar setups",
-    "news +0.00 from 1 headlines"
+    "20d +5.9%, 60d -8.4% (momentum rank -0.05)",
+    "trend 2/4 (price vs 20/50/200-day avg)",
+    "RSI 55",
+    "history: 41 similar setups, 49% rose, avg -0.13% over next 5d",
+    "news: none in 24h"
    ]
   },
   {
-   "symbol": "QQQ",
+   "symbol": "AAPL",
+   "score": -0.0353,
+   "parts": {
+    "momentum": 0.316,
+    "trend": 0.0,
+    "history": 0.0,
+    "news": -1.0,
+    "rsi": 0.2
+   },
+   "price": 342.93,
+   "shock": false,
+   "reasons": [
+    "20d -3.1%, 60d +4.2% (momentum rank +0.32)",
+    "trend 2/4 (price vs 20/50/200-day avg)",
+    "RSI 50",
+    "history: too few similar setups",
+    "news -0.78 from 1 headlines \u2014 \"Apple Posts Government-Mandated Notice on South Korean App Store Violations\""
+   ]
+  },
+  {
+   "symbol": "ARKK",
+   "score": -0.0587,
+   "parts": {
+    "momentum": 0.158,
+    "trend": 0.0,
+    "history": -0.63,
+    "news": 0.0,
+    "rsi": 0.2
+   },
+   "price": 76.56,
+   "shock": false,
+   "reasons": [
+    "20d +13.5%, 60d -14.4% (momentum rank +0.16)",
+    "trend 2/4 (price vs 20/50/200-day avg)",
+    "RSI 57",
+    "history: 69 similar setups, 33% rose, avg -1.19% over next 5d",
+    "news: none in 24h"
+   ]
+  },
+  {
+   "symbol": "MSFT",
+   "score": -0.0706,
+   "parts": {
+    "momentum": -0.684,
+    "trend": 0.5,
+    "history": -0.179,
+    "news": 0.303,
+    "rsi": 0.0
+   },
+   "price": 458.96,
+   "shock": false,
+   "reasons": [
+    "20d -7.5%, 60d -9.6% (momentum rank -0.68)",
+    "trend 3/4 (price vs 20/50/200-day avg)",
+    "RSI 46",
+    "history: 15 similar setups, 47% rose, avg -0.45% over next 5d",
+    "news +0.20 from 1 headlines \u2014 \"Microsoft Resolves Xbox Service Outage\""
+   ]
+  },
+  {
+   "symbol": "JPM",
+   "score": -0.0802,
+   "parts": {
+    "momentum": -0.632,
+    "trend": -0.5,
+    "history": 0.697,
+    "news": 0.633,
+    "rsi": 0.0
+   },
+   "price": 309.445,
+   "shock": false,
+   "reasons": [
+    "20d -2.4%, 60d -7.2% (momentum rank -0.63)",
+    "trend 1/4 (price vs 20/50/200-day avg)",
+    "RSI 46",
+    "history: 23 similar setups, 70% rose, avg +1.22% over next 5d",
+    "news +0.42 from 2 headlines \u2014 \"JPMorgan Chase & Co. Reports Increase in Voting Rights in Intertek Group\""
+   ]
+  },
+  {
+   "symbol": "TLT",
+   "score": -0.0933,
+   "parts": {
+    "momentum": 0.474,
+    "trend": -1.0,
+    "history": 0.073,
+    "news": 0.0,
+    "rsi": 0.0
+   },
+   "price": 79.72,
+   "shock": false,
+   "reasons": [
+    "20d -1.4%, 60d +3.6% (momentum rank +0.47)",
+    "trend 0/4 (price vs 20/50/200-day avg)",
+    "RSI 44",
+    "history: 76 similar setups, 51% rose, avg +0.19% over next 5d",
+    "news: none in 24h"
+   ]
+  },
+  {
+   "symbol": "TQQQ",
    "score": -0.1524,
    "parts": {
     "momentum": -0.158,
@@ -560,10 +600,10 @@
     "news": 0.0,
     "rsi": 0.2
    },
-   "price": 667.63,
+   "price": 53.15,
    "shock": false,
    "reasons": [
-    "20d +2.7%, 60d -9.2% (momentum rank -0.16)",
+    "20d +15.5%, 60d -31.1% (momentum rank -0.16)",
     "trend 1/4 (price vs 20/50/200-day avg)",
     "RSI 53",
     "history: too few similar setups",
@@ -571,199 +611,219 @@
    ]
   },
   {
-   "symbol": "MSFT",
-   "score": -0.1831,
-   "parts": {
-    "momentum": -0.632,
-    "trend": 0.0,
-    "history": 0.0,
-    "news": 0.043,
-    "rsi": 0.0
-   },
-   "price": 457.32,
-   "shock": false,
-   "reasons": [
-    "20d -7.1%, 60d -10.0% (momentum rank -0.63)",
-    "trend 2/4 (price vs 20/50/200-day avg)",
-    "RSI 46",
-    "history: too few similar setups",
-    "news +0.03 from 2 headlines \u2014 \"Alphabet and Microsoft Targeted by Italian Competition Authority Probe\""
-   ]
-  },
-  {
    "symbol": "UPRO",
-   "score": -0.1839,
+   "score": -0.1682,
    "parts": {
-    "momentum": -0.263,
+    "momentum": -0.211,
     "trend": -0.5,
     "history": 0.0,
     "news": 0.0,
     "rsi": 0.2
    },
-   "price": 121.22,
+   "price": 123.02,
    "shock": false,
    "reasons": [
-    "20d +1.2%, 60d -18.5% (momentum rank -0.26)",
+    "20d +4.7%, 60d -16.5% (momentum rank -0.21)",
     "trend 1/4 (price vs 20/50/200-day avg)",
-    "RSI 50",
-    "history: too few similar setups",
-    "news: none in 24h"
-   ]
-  },
-  {
-   "symbol": "TQQQ",
-   "score": -0.1997,
-   "parts": {
-    "momentum": -0.316,
-    "trend": -0.5,
-    "history": 0.0,
-    "news": 0.0,
-    "rsi": 0.2
-   },
-   "price": 51.7,
-   "shock": false,
-   "reasons": [
-    "20d +5.3%, 60d -32.9% (momentum rank -0.32)",
-    "trend 1/4 (price vs 20/50/200-day avg)",
-    "RSI 50",
+    "RSI 52",
     "history: too few similar setups",
     "news: none in 24h"
    ]
   },
   {
    "symbol": "XLK",
-   "score": -0.2313,
+   "score": -0.2155,
    "parts": {
-    "momentum": -0.421,
+    "momentum": -0.368,
     "trend": -0.5,
     "history": 0.0,
     "news": 0.0,
     "rsi": 0.2
    },
-   "price": 164.34,
+   "price": 165.88,
    "shock": false,
    "reasons": [
-    "20d +1.4%, 60d -15.4% (momentum rank -0.42)",
+    "20d +5.8%, 60d -14.6% (momentum rank -0.37)",
     "trend 1/4 (price vs 20/50/200-day avg)",
-    "RSI 51",
+    "RSI 53",
     "history: too few similar setups",
     "news: none in 24h"
    ]
   },
   {
-   "symbol": "JPM",
-   "score": -0.2655,
+   "symbol": "UNH",
+   "score": -0.2197,
    "parts": {
-    "momentum": -0.684,
+    "momentum": -0.316,
     "trend": -0.5,
-    "history": -0.103,
-    "news": 0.569,
+    "history": 0.0,
+    "news": 0.0,
     "rsi": 0.0
    },
-   "price": 307.49,
+   "price": 346.32,
    "shock": false,
    "reasons": [
-    "20d -2.9%, 60d -8.2% (momentum rank -0.68)",
+    "20d +2.0%, 60d -7.0% (momentum rank -0.32)",
     "trend 1/4 (price vs 20/50/200-day avg)",
-    "RSI 44",
-    "history: 76 similar setups, 49% rose, avg -0.31% over next 5d",
-    "news +0.38 from 3 headlines \u2014 \"J.P. Morgan Asset Management Announces Estimated December 2026 Cash Distributions for JPMo\""
+    "RSI 43",
+    "history: too few similar setups",
+    "news +0.00 from 1 headlines"
    ]
   },
   {
    "symbol": "SOXL",
-   "score": -0.2882,
+   "score": -0.2671,
    "parts": {
     "momentum": -0.474,
     "trend": -0.5,
-    "history": -0.106,
+    "history": 0.0,
     "news": 0.0,
     "rsi": 0.0
    },
-   "price": 37.845,
+   "price": 38.66,
    "shock": false,
    "reasons": [
-    "20d -12.4%, 60d -73.4% (momentum rank -0.47)",
+    "20d +18.6%, 60d -73.7% (momentum rank -0.47)",
     "trend 1/4 (price vs 20/50/200-day avg)",
-    "RSI 44",
-    "history: 84 similar setups, 50% rose, avg -0.42% over next 5d",
+    "RSI 45",
+    "history: too few similar setups",
+    "news: none in 24h"
+   ]
+  },
+  {
+   "symbol": "SMH",
+   "score": -0.2987,
+   "parts": {
+    "momentum": -0.579,
+    "trend": -0.5,
+    "history": 0.0,
+    "news": 0.0,
+    "rsi": 0.0
+   },
+   "price": 446.54,
+   "shock": false,
+   "reasons": [
+    "20d +4.9%, 60d -26.2% (momentum rank -0.58)",
+    "trend 1/4 (price vs 20/50/200-day avg)",
+    "RSI 48",
+    "history: too few similar setups",
+    "news: none in 24h"
+   ]
+  },
+  {
+   "symbol": "CAT",
+   "score": -0.3261,
+   "parts": {
+    "momentum": -0.737,
+    "trend": -0.5,
+    "history": 0.0,
+    "news": 0.0,
+    "rsi": 0.2
+   },
+   "price": 584.73,
+   "shock": false,
+   "reasons": [
+    "20d +8.2%, 60d -29.1% (momentum rank -0.74)",
+    "trend 1/4 (price vs 20/50/200-day avg)",
+    "RSI 53",
+    "history: too few similar setups",
     "news: none in 24h"
    ]
   },
   {
    "symbol": "IWM",
-   "score": -0.3132,
+   "score": -0.3289,
    "parts": {
-    "momentum": -0.211,
+    "momentum": -0.263,
     "trend": -1.0,
     "history": 0.0,
     "news": 0.0,
     "rsi": 0.0
    },
-   "price": 265.48,
+   "price": 266.48,
    "shock": false,
    "reasons": [
-    "20d +0.3%, 60d -4.8% (momentum rank -0.21)",
+    "20d +0.2%, 60d -4.1% (momentum rank -0.26)",
     "trend 0/4 (price vs 20/50/200-day avg)",
-    "RSI 47",
+    "RSI 48",
     "history: too few similar setups",
     "news: none in 24h"
    ]
   },
   {
    "symbol": "GS",
-   "score": -0.364,
+   "score": -0.361,
    "parts": {
     "momentum": -0.526,
     "trend": -0.5,
-    "history": -0.526,
-    "news": 0.161,
+    "history": -0.794,
+    "news": 0.538,
     "rsi": 0.0
    },
-   "price": 811.47,
+   "price": 813.04,
    "shock": false,
    "reasons": [
-    "20d -0.9%, 60d -10.9% (momentum rank -0.53)",
+    "20d +1.5%, 60d -10.7% (momentum rank -0.53)",
     "trend 1/4 (price vs 20/50/200-day avg)",
-    "RSI 46",
-    "history: 30 similar setups, 40% rose, avg -1.30% over next 5d",
-    "news +0.11 from 4 headlines \u2014 \"Goldman Sachs Files Regulatory Disclosure Regarding Permanent TSB Group Holdings\""
+    "RSI 47",
+    "history: 17 similar setups, 35% rose, avg -2.93% over next 5d",
+    "news +0.36 from 7 headlines \u2014 \"Goldman Sachs Economics Team Review of 2026 Forecasts\""
    ]
   },
   {
-   "symbol": "UBER",
-   "score": -0.4006,
+   "symbol": "NVDA",
+   "score": -0.3762,
    "parts": {
-    "momentum": -0.842,
-    "trend": -1.0,
-    "history": 0.149,
-    "news": 0.482,
+    "momentum": -0.947,
+    "trend": -0.5,
+    "history": 0.245,
+    "news": -0.106,
     "rsi": 0.0
    },
-   "price": 61.095,
+   "price": 138.735,
    "shock": false,
    "reasons": [
-    "20d -4.6%, 60d -10.4% (momentum rank -0.84)",
-    "trend 0/4 (price vs 20/50/200-day avg)",
-    "RSI 42",
-    "history: 85 similar setups, 54% rose, avg +0.27% over next 5d",
-    "news +0.32 from 3 headlines \u2014 \"Truist Securities Lowers Uber Technologies Price Target\""
+    "20d -10.6%, 60d -38.8% (momentum rank -0.95)",
+    "trend 1/4 (price vs 20/50/200-day avg)",
+    "RSI 45",
+    "history: 32 similar setups, 53% rose, avg +0.73% over next 5d",
+    "news -0.07 from 6 headlines \u2014 \"NVIDIA-Linked Chip Smuggling Scandal Highlights Export Control Challenges\""
+   ]
+  },
+  {
+   "symbol": "CRM",
+   "score": -0.3802,
+   "parts": {
+    "momentum": -1.0,
+    "trend": -0.5,
+    "history": -0.376,
+    "news": 1.0,
+    "rsi": -0.3
+   },
+   "price": 153.99,
+   "shock": false,
+   "reasons": [
+    "20d -20.1%, 60d -31.5% (momentum rank -1.00)",
+    "trend 1/4 (price vs 20/50/200-day avg)",
+    "RSI 23",
+    "history: 35 similar setups, 43% rose, avg -0.93% over next 5d",
+    "news +0.77 from 1 headlines \u2014 \"Salesforce Security Chief Recognized in CI50 AI Defense Ranking\""
    ]
   },
   {
    "symbol": "GOOGL",
-   "score": -0.4155,
+   "score": -0.4313,
    "parts": {
-    "momentum": -0.368,
+    "momentum": -0.421,
     "trend": -0.5,
     "history": -1.0,
     "news": 0.0,
     "rsi": 0.2
    },
-   "price": 289.3,
+   "price": 289.23,
    "shock": false,
    "reasons": [
-    "20d +2.6%, 60d -15.5% (momentum rank -0.37)",
+    "20d +3.7%, 60d -15.1% (momentum rank -0.42)",
     "trend 1/4 (price vs 20/50/200-day avg)",
     "RSI 54",
     "history: 24 similar setups, 25% rose, avg -2.02% over next 5d",
@@ -771,123 +831,63 @@
    ]
   },
   {
-   "symbol": "CAT",
-   "score": -0.4477,
+   "symbol": "UBER",
+   "score": -0.4853,
    "parts": {
-    "momentum": -0.789,
-    "trend": -0.5,
-    "history": 0.0,
-    "news": -0.573,
-    "rsi": 0.0
-   },
-   "price": 573.99,
-   "shock": false,
-   "reasons": [
-    "20d +4.9%, 60d -29.8% (momentum rank -0.79)",
-    "trend 1/4 (price vs 20/50/200-day avg)",
-    "RSI 50",
-    "history: too few similar setups",
-    "news -0.38 from 1 headlines \u2014 \"Securities Class Action Lawsuit Filed Against Caterpillar Inc.\""
-   ]
-  },
-  {
-   "symbol": "SMH",
-   "score": -0.4532,
-   "parts": {
-    "momentum": -0.579,
-    "trend": -0.5,
-    "history": -0.773,
+    "momentum": -0.895,
+    "trend": -1.0,
+    "history": 0.165,
     "news": 0.0,
     "rsi": 0.0
    },
-   "price": 443.285,
+   "price": 61.29,
    "shock": false,
    "reasons": [
-    "20d -3.4%, 60d -25.9% (momentum rank -0.58)",
-    "trend 1/4 (price vs 20/50/200-day avg)",
-    "RSI 48",
-    "history: 37 similar setups, 35% rose, avg -1.90% over next 5d",
-    "news: none in 24h"
+    "20d -5.3%, 60d -11.6% (momentum rank -0.89)",
+    "trend 0/4 (price vs 20/50/200-day avg)",
+    "RSI 43",
+    "history: 84 similar setups, 55% rose, avg +0.28% over next 5d",
+    "news +0.00 from 2 headlines"
    ]
   },
   {
    "symbol": "GLD",
-   "score": -0.5201,
+   "score": -0.4868,
    "parts": {
-    "momentum": -0.737,
+    "momentum": -0.789,
     "trend": -1.0,
-    "history": -0.245,
+    "history": 0.0,
     "news": 0.0,
     "rsi": 0.0
    },
-   "price": 329.27,
+   "price": 330.09,
    "shock": false,
    "reasons": [
-    "20d -1.1%, 60d -12.9% (momentum rank -0.74)",
+    "20d +1.4%, 60d -13.8% (momentum rank -0.79)",
     "trend 0/4 (price vs 20/50/200-day avg)",
     "RSI 40",
-    "history: 91 similar setups, 44% rose, avg -0.50% over next 5d",
-    "news: none in 24h"
-   ]
-  },
-  {
-   "symbol": "NVDA",
-   "score": -0.5236,
-   "parts": {
-    "momentum": -0.947,
-    "trend": -1.0,
-    "history": -0.428,
-    "news": 0.641,
-    "rsi": 0.0
-   },
-   "price": 135.16,
-   "shock": false,
-   "reasons": [
-    "20d -18.0%, 60d -40.8% (momentum rank -0.95)",
-    "trend 0/4 (price vs 20/50/200-day avg)",
-    "RSI 43",
-    "history: 54 similar setups, 46% rose, avg -1.41% over next 5d",
-    "news +0.43 from 4 headlines \u2014 \"US Congress Passes New Export Restrictions on Advanced Semiconductors\""
-   ]
-  },
-  {
-   "symbol": "CRM",
-   "score": -0.5247,
-   "parts": {
-    "momentum": -1.0,
-    "trend": -0.5,
-    "history": -0.348,
-    "news": 0.0,
-    "rsi": -0.3
-   },
-   "price": 154.36,
-   "shock": false,
-   "reasons": [
-    "20d -16.5%, 60d -31.9% (momentum rank -1.00)",
-    "trend 1/4 (price vs 20/50/200-day avg)",
-    "RSI 23",
-    "history: 34 similar setups, 44% rose, avg -0.92% over next 5d",
+    "history: too few similar setups",
     "news: none in 24h"
    ]
   },
   {
    "symbol": "COIN",
-   "score": -0.6076,
+   "score": -0.6101,
    "parts": {
-    "momentum": -0.895,
+    "momentum": -0.842,
     "trend": -1.0,
-    "history": -0.579,
-    "news": 0.178,
+    "history": -0.537,
+    "news": 0.0,
     "rsi": 0.0
    },
-   "price": 93.9,
+   "price": 98.0,
    "shock": false,
    "reasons": [
-    "20d -13.7%, 60d -51.0% (momentum rank -0.89)",
+    "20d -4.2%, 60d -48.4% (momentum rank -0.84)",
     "trend 0/4 (price vs 20/50/200-day avg)",
-    "RSI 39",
-    "history: 89 similar setups, 38% rose, avg -1.37% over next 5d",
-    "news +0.12 from 4 headlines \u2014 \"Coinbase Joins Post-Quantum Institutional Alliance\""
+    "RSI 43",
+    "history: 90 similar setups, 39% rose, avg -1.26% over next 5d",
+    "news +0.00 from 1 headlines"
    ]
   }
  ],
