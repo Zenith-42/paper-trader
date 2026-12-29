@@ -1,5 +1,77 @@
 [
  {
+  "t": "2026-12-29T15:40:55-05:00",
+  "side": "buy",
+  "symbol": "TSLA",
+  "usd": 16123.92,
+  "price": 384.85,
+  "status": "pending_new",
+  "why": "Rank #2 with score +0.56",
+  "error": null,
+  "score": 0.5564,
+  "reasons": [
+   "20d -7.0%, 60d +3.8% (momentum rank +0.26)",
+   "trend 4/4 (price vs 20/50/200-day avg)",
+   "RSI 51",
+   "history: 20 similar setups, 65% rose, avg +2.38% over next 5d",
+   "news +0.21 from 2 headlines \u2014 \"NHTSA Opens Engineering Analysis into Tesla Door Handles\""
+  ]
+ },
+ {
+  "t": "2026-12-29T15:40:55-05:00",
+  "side": "buy",
+  "symbol": "XLV",
+  "usd": 16123.92,
+  "price": 181.71,
+  "status": "pending_new",
+  "why": "Rank #1 with score +0.59",
+  "error": null,
+  "score": 0.5882,
+  "reasons": [
+   "20d -0.5%, 60d +9.8% (momentum rank +0.63)",
+   "trend 4/4 (price vs 20/50/200-day avg)",
+   "RSI 55",
+   "history: 20 similar setups, 75% rose, avg +0.57% over next 5d",
+   "news: none in 24h"
+  ]
+ },
+ {
+  "t": "2026-12-29T15:40:55-05:00",
+  "side": "sell",
+  "symbol": "LLY",
+  "usd": 15320.82,
+  "price": 1351.74,
+  "status": "pending_new",
+  "why": "Dropped to rank #11 (keep if top 10)",
+  "error": null,
+  "score": 0.3875,
+  "reasons": [
+   "20d -3.1%, 60d +18.4% (momentum rank +0.89)",
+   "trend 2/4 (price vs 20/50/200-day avg)",
+   "RSI 49",
+   "history: 33 similar setups, 48% rose, avg -0.50% over next 5d",
+   "news +0.84 from 1 headlines \u2014 \"Eli Lilly and King Faisal Specialist Hospital (KFSH) Announce Radiopharmaceutical Manufact\""
+  ]
+ },
+ {
+  "t": "2026-12-29T15:40:55-05:00",
+  "side": "sell",
+  "symbol": "AMZN",
+  "usd": 17411.37,
+  "price": 273.8,
+  "status": "pending_new",
+  "why": "Dropped to rank #13 (keep if top 10)",
+  "error": null,
+  "score": 0.325,
+  "reasons": [
+   "20d +5.8%, 60d +8.9% (momentum rank +0.79)",
+   "trend 4/4 (price vs 20/50/200-day avg)",
+   "RSI 63",
+   "history: 44 similar setups, 30% rose, avg -2.28% over next 5d",
+   "news: none in 24h"
+  ]
+ },
+ {
   "t": "2026-12-23T14:30:02-05:00",
   "side": "buy",
   "symbol": "META",
