@@ -1,5 +1,41 @@
 [
  {
+  "t": "2026-12-30T15:07:46-05:00",
+  "side": "buy",
+  "symbol": "GE",
+  "usd": 16031.3,
+  "price": 349.93,
+  "status": "pending_new",
+  "why": "Rank #3 with score +0.49",
+  "error": null,
+  "score": 0.4895,
+  "reasons": [
+   "20d +4.0%, 60d +14.4% (momentum rank +0.74)",
+   "trend 4/4 (price vs 20/50/200-day avg)",
+   "RSI 57",
+   "history: 65 similar setups, 51% rose, avg -0.09% over next 5d",
+   "news: none in 24h"
+  ]
+ },
+ {
+  "t": "2026-12-30T15:07:46-05:00",
+  "side": "sell",
+  "symbol": "TSLA",
+  "usd": 16092.7,
+  "price": 384.1,
+  "status": "pending_new",
+  "why": "Dropped to rank #13 (keep if top 10)",
+  "error": null,
+  "score": 0.2387,
+  "reasons": [
+   "20d -9.5%, 60d +1.4% (momentum rank +0.26)",
+   "trend 3/4 (price vs 20/50/200-day avg)",
+   "RSI 51",
+   "history: 24 similar setups, 46% rose, avg -1.18% over next 5d",
+   "news +0.40 from 1 headlines \u2014 \"Tesla Reports Near-Sellout of Megapack Energy Storage for 2027\""
+  ]
+ },
+ {
   "t": "2026-12-29T15:40:55-05:00",
   "side": "buy",
   "symbol": "TSLA",
