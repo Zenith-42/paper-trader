@@ -1,5 +1,41 @@
 [
  {
+  "t": "2026-12-31T15:27:42-05:00",
+  "side": "buy",
+  "symbol": "TSLA",
+  "usd": 15917.58,
+  "price": 390.69,
+  "status": "pending_new",
+  "why": "Rank #2 with score +0.60",
+  "error": null,
+  "score": 0.597,
+  "reasons": [
+   "20d -8.0%, 60d +2.6% (momentum rank +0.32)",
+   "trend 4/4 (price vs 20/50/200-day avg)",
+   "RSI 54",
+   "history: 20 similar setups, 65% rose, avg +2.38% over next 5d",
+   "news +0.32 from 6 headlines \u2014 \"Tesla Poised for First Annual Delivery Growth in Three Years\""
+  ]
+ },
+ {
+  "t": "2026-12-31T15:27:42-05:00",
+  "side": "sell",
+  "symbol": "XLV",
+  "usd": 15912.75,
+  "price": 179.35,
+  "status": "pending_new",
+  "why": "Dropped to rank #11 (keep if top 10)",
+  "error": null,
+  "score": 0.3137,
+  "reasons": [
+   "20d -2.0%, 60d +7.8% (momentum rank +0.79)",
+   "trend 2/4 (price vs 20/50/200-day avg)",
+   "RSI 48",
+   "history: 22 similar setups, 64% rose, avg +0.45% over next 5d",
+   "news: none in 24h"
+  ]
+ },
+ {
   "t": "2026-12-30T15:07:46-05:00",
   "side": "buy",
   "symbol": "GE",
